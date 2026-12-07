@@ -1,5 +1,6 @@
 import type { EducationItem, Profile, SocialLink } from "@/models";
 import { parseMarkdownContent } from "./markdown.service";
+import { requireNonEmptyString, sanitizeUrl } from "./validation.service";
 
 export function getProfile(): Profile {
   const { data, content } = parseMarkdownContent("profile.md");
@@ -16,16 +17,14 @@ export function getProfile(): Profile {
   const socials: SocialLink[] = Array.isArray(data.socials)
     ? data.socials.map((item: Record<string, unknown>) => ({
         label: String(item.label ?? ""),
-        url: String(item.url ?? "#"),
+        url: sanitizeUrl(item.url, "#"),
       }))
     : [];
 
   return {
-    name: String(data.name ?? "Yahya Zini"),
-    headline: String(
-      data.headline ?? "Salesforce Developer & Full Stack Software Engineer"
-    ),
-    photoUrl: String(data.photoUrl ?? "/images/photo.png"),
+    name: requireNonEmptyString(data.name, "profile.name"),
+    headline: requireNonEmptyString(data.headline, "profile.headline"),
+    photoUrl: sanitizeUrl(data.photoUrl, "/images/photo.png"),
     location: String(data.location ?? ""),
     availability: String(data.availability ?? ""),
     summary: content.trim(),

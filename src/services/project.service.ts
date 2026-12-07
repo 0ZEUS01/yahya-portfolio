@@ -1,5 +1,10 @@
 import type { CategorizedProjects, Project } from "@/models";
 import { parseMarkdownContent } from "./markdown.service";
+import {
+  requireNonEmptyString,
+  sanitizeEmbedUrl,
+  sanitizeUrl,
+} from "./validation.service";
 
 export function getCategorizedProjects(): CategorizedProjects {
   const { data } = parseMarkdownContent("projects.md");
@@ -8,12 +13,12 @@ export function getCategorizedProjects(): CategorizedProjects {
   const normalized: Project[] = rawItems.map(
     (item: Record<string, unknown>, index: number) => ({
       id: String(item.id ?? `project-${index}`),
-      title: String(item.title ?? ""),
+      title: requireNonEmptyString(item.title, `projects[${index}].title`),
       tagline: String(item.tagline ?? ""),
       featured: Boolean(item.featured),
-      demoVideoUrl: item.demoVideoUrl ? String(item.demoVideoUrl) : undefined,
-      repoUrl: item.repoUrl ? String(item.repoUrl) : undefined,
-      liveUrl: item.liveUrl ? String(item.liveUrl) : undefined,
+      demoVideoUrl: sanitizeEmbedUrl(item.demoVideoUrl),
+      repoUrl: item.repoUrl ? sanitizeUrl(item.repoUrl) : undefined,
+      liveUrl: item.liveUrl ? sanitizeUrl(item.liveUrl) : undefined,
       problem: String(item.problem ?? ""),
       solution: String(item.solution ?? ""),
       impact: String(item.impact ?? ""),
