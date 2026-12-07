@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getPortfolioData } from "@/services/contentService";
+import { getPortfolioData } from "@/services";
 
 export async function GET() {
   try {
@@ -9,6 +9,7 @@ export async function GET() {
         status: "ok",
         timestamp: new Date().toISOString(),
         counts: {
+          education: data.profile.education.length,
           experiences: data.experiences.length,
           featuredProjects: data.featuredProjects.length,
           otherProjects: data.otherProjects.length,
@@ -19,7 +20,7 @@ export async function GET() {
     );
   } catch {
     return NextResponse.json(
-      { status: "error", message: "Content validation failed" },
+      { status: "error", message: "Failed to load Markdown portfolio content" },
       { status: 500 }
     );
   }
