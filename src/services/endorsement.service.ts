@@ -1,5 +1,6 @@
 import type { Endorsement } from "@/models";
 import { parseMarkdownContent } from "./markdown.service";
+import { sanitizeUrl } from "./validation.service";
 
 export function getEndorsements(): Endorsement[] {
   const { data } = parseMarkdownContent("endorsements.md");
@@ -13,5 +14,6 @@ export function getEndorsements(): Endorsement[] {
     relationship: String(item.relationship ?? ""),
     quote: String(item.quote ?? ""),
     date: String(item.date ?? ""),
+    photoUrl: item.photoUrl ? sanitizeUrl(item.photoUrl) : undefined,
   }));
 }

@@ -1,6 +1,4 @@
-"use client";
-
-import { useState } from "react";
+import Image from "next/image";
 import type { Endorsement, Experience } from "@/models";
 
 interface ExperienceSectionProps {
@@ -12,119 +10,117 @@ export function ExperienceSection({
   experiences,
   endorsements,
 }: ExperienceSectionProps) {
-  const [openPopupId, setOpenPopupId] = useState<string | null>(null);
-
-  const endorsementMap = new Map(endorsements.map((item) => [item.id, item]));
-  const activeEndorsement = openPopupId
-    ? endorsementMap.get(openPopupId) ?? endorsements[0]
-    : null;
-
   return (
     <section id="experience" className="mx-auto max-w-5xl px-6 py-12">
+      {/* Experiences */}
       <div className="flex flex-wrap items-baseline justify-between gap-4">
         <h1 className="text-2xl font-extrabold tracking-tight text-[var(--ink-primary)] sm:text-3xl">
           Experience
         </h1>
         <span className="font-mono text-xs text-[var(--ink-secondary)]">
-          Roles, Stack & Colleague Endorsements
+          Roles, Impact & Stack
         </span>
       </div>
 
       <div className="mt-6 space-y-4">
-        {experiences.map((exp, index) => {
-          const targetId =
-            exp.endorsementId && endorsementMap.has(exp.endorsementId)
-              ? exp.endorsementId
-              : endorsements[index % Math.max(endorsements.length, 1)]?.id;
-          const isOpen = Boolean(targetId && openPopupId === targetId);
-
-          return (
-            <article
-              key={exp.id}
-              className="relative rounded-xl border border-[var(--border-stone)] bg-[var(--bg-card)] p-5"
-            >
-              <div className="flex flex-wrap items-start justify-between gap-3">
-                <div>
-                  <h2 className="text-base font-bold text-[var(--ink-primary)]">
-                    {exp.role}{" "}
-                    <span className="text-[var(--accent-burgundy)]">
-                      · {exp.company}
-                    </span>
-                  </h2>
-                  <p className="font-mono text-xs text-[var(--ink-secondary)]">
-                    {exp.location} · {exp.period}
-                  </p>
-                </div>
-
-                {targetId && (
-                  <button
-                    type="button"
-                    onClick={() => setOpenPopupId(isOpen ? null : targetId)}
-                    className="cursor-pointer rounded-md border border-[var(--accent-burgundy)] px-3 py-1.5 text-xs font-semibold text-[var(--accent-burgundy)] transition-colors hover:bg-[var(--accent-burgundy)] hover:text-white"
-                  >
-                    {isOpen ? "Hide Endorsement" : "Endorsement Popup"}
-                  </button>
-                )}
-              </div>
-
-              <p className="mt-2.5 text-sm leading-relaxed text-[var(--ink-secondary)]">
-                {exp.summary}
+        {experiences.map((exp) => (
+          <article
+            key={exp.id}
+            className="rounded-xl border border-[var(--border-stone)] bg-[var(--bg-card)] p-5"
+          >
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h2 className="text-base font-bold text-[var(--ink-primary)]">
+                {exp.role}{" "}
+                <span className="text-[var(--accent-burgundy)]">
+                  · {exp.company}
+                </span>
+              </h2>
+              <p className="font-mono text-xs text-[var(--ink-secondary)]">
+                {exp.location} · {exp.period}
               </p>
+            </div>
 
-              <ul className="mt-3 space-y-1 text-xs leading-relaxed text-[var(--ink-primary)]">
-                {exp.achievements.map((bullet) => (
-                  <li key={bullet} className="flex items-start gap-2">
-                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-burgundy)]" />
-                    <span>{bullet}</span>
-                  </li>
-                ))}
-              </ul>
+            <p className="mt-2.5 text-sm leading-relaxed text-[var(--ink-secondary)]">
+              {exp.summary}
+            </p>
 
-              <div className="mt-3.5 flex flex-wrap gap-1.5">
-                {exp.stack.map((tool) => (
-                  <span
-                    key={tool}
-                    className="rounded bg-[var(--bg-subtle)] px-2 py-0.5 font-mono text-[11px] text-[var(--ink-primary)]"
-                  >
-                    {tool}
-                  </span>
-                ))}
-              </div>
+            <ul className="mt-3 space-y-1 text-xs leading-relaxed text-[var(--ink-primary)]">
+              {exp.achievements.map((bullet) => (
+                <li key={bullet} className="flex items-start gap-2">
+                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-burgundy)]" />
+                  <span>{bullet}</span>
+                </li>
+              ))}
+            </ul>
 
-              {isOpen && activeEndorsement && (
-                <div
-                  role="dialog"
-                  aria-label="Colleague or Manager Endorsement"
-                  className="mt-4 rounded-lg border border-[var(--accent-burgundy)]/40 bg-[var(--bg-page)] p-4 shadow-sm"
+            <div className="mt-3.5 flex flex-wrap gap-1.5">
+              {exp.stack.map((tool) => (
+                <span
+                  key={tool}
+                  className="rounded bg-[var(--bg-subtle)] px-2 py-0.5 font-mono text-[11px] text-[var(--ink-primary)]"
                 >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-mono text-xs font-semibold text-[var(--accent-burgundy)]">
-                      {activeEndorsement.relationship} Endorsement
-                    </span>
-                    <button
-                      type="button"
-                      onClick={() => setOpenPopupId(null)}
-                      className="cursor-pointer text-xs font-semibold text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
-                    >
-                      Close ✕
-                    </button>
-                  </div>
-                  <blockquote className="mt-2 text-sm italic text-[var(--ink-primary)]">
-                    “{activeEndorsement.quote}”
-                  </blockquote>
-                  <p className="mt-2 text-xs text-[var(--ink-secondary)]">
-                    <strong className="text-[var(--ink-primary)]">
-                      {activeEndorsement.author}
-                    </strong>{" "}
-                    — {activeEndorsement.role}, {activeEndorsement.company} (
-                    {activeEndorsement.date})
-                  </p>
-                </div>
-              )}
-            </article>
-          );
-        })}
+                  {tool}
+                </span>
+              ))}
+            </div>
+          </article>
+        ))}
       </div>
+
+      {/* General Endorsements Section Under Experiences */}
+      {endorsements.length > 0 && (
+        <div id="endorsements" className="mt-14">
+          <div className="flex flex-wrap items-baseline justify-between gap-4">
+            <h2 className="text-xl font-extrabold tracking-tight text-[var(--ink-primary)]">
+              Endorsements
+            </h2>
+            <span className="font-mono text-xs text-[var(--ink-secondary)]">
+              Feedback from Colleagues & Managers
+            </span>
+          </div>
+
+          <div className="mt-5 grid grid-cols-1 gap-5 md:grid-cols-2">
+            {endorsements.map((item) => (
+              <article
+                key={item.id}
+                className="flex flex-col justify-between rounded-xl border border-[var(--border-stone)] bg-[var(--bg-card)] p-5"
+              >
+                <blockquote className="text-sm leading-relaxed italic text-[var(--ink-primary)]">
+                  &ldquo;{item.quote}&rdquo;
+                </blockquote>
+
+                <div className="mt-4 flex items-center gap-3.5 border-t border-[var(--border-stone)] pt-4">
+                  <div className="h-12 w-12 shrink-0 overflow-hidden rounded-full border border-[var(--border-stone)] bg-[var(--bg-subtle)]">
+                    {item.photoUrl ? (
+                      <Image
+                        src={item.photoUrl}
+                        alt={item.author}
+                        width={48}
+                        height={48}
+                        className="h-12 w-12 object-cover object-top"
+                      />
+                    ) : (
+                      <div className="flex h-full w-full items-center justify-center font-mono text-xs font-bold text-[var(--accent-burgundy)]">
+                        {item.author.slice(0, 2).toUpperCase()}
+                      </div>
+                    )}
+                  </div>
+
+                  <div>
+                    <p className="text-sm font-bold text-[var(--ink-primary)]">
+                      {item.author}
+                    </p>
+                    <p className="text-xs text-[var(--ink-secondary)]">
+                      {item.role}
+                      {item.company ? ` · ${item.company}` : ""}
+                    </p>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      )}
     </section>
   );
 }

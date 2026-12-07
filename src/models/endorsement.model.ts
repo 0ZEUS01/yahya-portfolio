@@ -6,4 +6,5 @@ export interface Endorsement {
   relationship: string;
   quote: string;
   date: string;
+  photoUrl?: string;
 }

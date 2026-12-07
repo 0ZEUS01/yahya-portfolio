@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -8,24 +8,29 @@ interface NavbarProps {
     name: string;
 }
 
-function getInitialDarkMode(): boolean {
-    if (typeof window === "undefined") {
+function readThemeFromDom(): boolean {
+    if (typeof document === "undefined") {
         return false;
     }
-    const saved = window.localStorage.getItem("theme");
-    if (saved === "dark") return true;
-    if (saved === "light") return false;
-    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+    return document.documentElement.classList.contains("dark");
 }
 
 export function Navbar({ name }: NavbarProps) {
     const pathname = usePathname();
-    const [isDark, setIsDark] = useState<boolean>(getInitialDarkMode);
+    const [isDark, setIsDark] = useState<boolean>(readThemeFromDom);
 
-    useEffect(() => {
-        document.documentElement.classList.toggle("dark", isDark);
-        window.localStorage.setItem("theme", isDark ? "dark" : "light");
-    }, [isDark]);
+    const handleToggleTheme = () => {
+        setIsDark((prev) => {
+            const next = !prev;
+            document.documentElement.classList.toggle("dark", next);
+            try {
+                window.localStorage.setItem("theme", next ? "dark" : "light");
+            } catch {
+                // Ignore storage errors in restricted browser contexts
+            }
+            return next;
+        });
+    };
 
     const isExperiencePage = pathname === "/experience";
 
@@ -68,7 +73,7 @@ export function Navbar({ name }: NavbarProps) {
 
                     <button
                         type="button"
-                        onClick={() => setIsDark((prev) => !prev)}
+                        onClick={handleToggleTheme}
                         aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
                         className="cursor-pointer rounded-md border border-[var(--border-stone)] bg-[var(--bg-card)] px-3 py-1.5 font-mono text-xs font-semibold text-[var(--ink-primary)] transition-colors hover:border-[var(--accent-burgundy)] hover:text-[var(--accent-burgundy)]"
                     >

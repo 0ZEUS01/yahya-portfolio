@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
   --bg-page: #f7f5f0;
@@ -9,6 +10,17 @@
   --accent-burgundy: #6e1d2b;
   --accent-burgundy-hover: #541420;
   --border-stone: #e2dbd0;
+}
+
+html.dark {
+  --bg-page: #14110f;
+  --bg-card: #1d1816;
+  --bg-subtle: #28211e;
+  --ink-primary: #f5f1ea;
+  --ink-secondary: #b8afa4;
+  --accent-burgundy: #b83b50;
+  --accent-burgundy-hover: #9c2d40;
+  --border-stone: #342b27;
 }
 
 html {
@@ -22,6 +34,7 @@ body {
   color: var(--ink-primary);
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
   overflow-x: hidden;
+  transition: background-color 180ms ease, color 180ms ease;
 }
 
 code,
