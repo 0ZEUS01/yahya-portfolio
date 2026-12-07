@@ -12,10 +12,38 @@ const jetbrainsMono = JetBrains_Mono({
   variable: "--font-mono",
 });
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "http://localhost:3000";
+
+const title = "Yahya Zini — Salesforce Developer & Full Stack Software Engineer";
+const description =
+  "30-second scannable portfolio: profile, education, top 3 demo-video projects, and experience with colleague endorsements.";
+
 export const metadata: Metadata = {
-  title: "Yahya Zini — Salesforce Developer & Full Stack Software Engineer",
-  description:
-    "30-second scannable portfolio: profile, education, top 3 demo-video projects, and experience with endorsements.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Yahya Zini Portfolio",
+    title,
+    description,
+    images: [
+      {
+        url: "/images/photo.png",
+        width: 1200,
+        height: 630,
+        alt: "Yahya Zini — Salesforce Developer & Full Stack Software Engineer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/images/photo.png"],
+  },
 };
 
 export default function RootLayout({
