@@ -4,6 +4,7 @@ export interface Project {
   tagline: string;
   featured: boolean;
   demoVideoUrl?: string;
+  imageUrl?: string;
   repoUrl?: string;
   liveUrl?: string;
   problem: string;

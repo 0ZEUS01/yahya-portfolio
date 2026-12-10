@@ -11,19 +11,26 @@ export function getCategorizedProjects(): CategorizedProjects {
   const rawItems = Array.isArray(data.items) ? data.items : [];
 
   const normalized: Project[] = rawItems.map(
-    (item: Record<string, unknown>, index: number) => ({
-      id: String(item.id ?? `project-${index}`),
-      title: requireNonEmptyString(item.title, `projects[${index}].title`),
-      tagline: String(item.tagline ?? ""),
-      featured: Boolean(item.featured),
-      demoVideoUrl: sanitizeEmbedUrl(item.demoVideoUrl),
-      repoUrl: item.repoUrl ? sanitizeUrl(item.repoUrl) : undefined,
-      liveUrl: item.liveUrl ? sanitizeUrl(item.liveUrl) : undefined,
-      problem: String(item.problem ?? ""),
-      solution: String(item.solution ?? ""),
-      impact: String(item.impact ?? ""),
-      stack: Array.isArray(item.stack) ? item.stack.map(String) : [],
-    })
+    (item: Record<string, unknown>, index: number) => {
+      const sanitizedImage = item.imageUrl
+        ? sanitizeUrl(item.imageUrl, "")
+        : "";
+
+      return {
+        id: String(item.id ?? `project-${index}`),
+        title: requireNonEmptyString(item.title, `projects[${index}].title`),
+        tagline: String(item.tagline ?? ""),
+        featured: Boolean(item.featured),
+        demoVideoUrl: sanitizeEmbedUrl(item.demoVideoUrl),
+        imageUrl: sanitizedImage || undefined,
+        repoUrl: item.repoUrl ? sanitizeUrl(item.repoUrl) : undefined,
+        liveUrl: item.liveUrl ? sanitizeUrl(item.liveUrl) : undefined,
+        problem: String(item.problem ?? ""),
+        solution: String(item.solution ?? ""),
+        impact: String(item.impact ?? ""),
+        stack: Array.isArray(item.stack) ? item.stack.map(String) : [],
+      };
+    }
   );
 
   return {

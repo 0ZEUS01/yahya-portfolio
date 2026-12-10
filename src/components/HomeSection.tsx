@@ -137,14 +137,14 @@ export function HomeSection({
         </div>
       </div>
 
-      {/* 2. Projects First: Top 3 Featured Demo Projects + Other Projects */}
+      {/* 2. Projects First: Top 3 Featured Projects (Video or Image) + Other Projects */}
       <div id="projects" className="mt-12">
         <div className="flex items-baseline justify-between gap-4">
           <h2 className="text-xl font-extrabold tracking-tight text-[var(--ink-primary)]">
             Featured Projects
           </h2>
           <span className="font-mono text-xs text-[var(--ink-secondary)]">
-            Top 3 · Demo & Impact
+            Top 3 · Preview & Impact
           </span>
         </div>
 
@@ -155,7 +155,7 @@ export function HomeSection({
               className="flex flex-col justify-between rounded-xl border border-[var(--border-stone)] bg-[var(--bg-card)] p-4"
             >
               <div>
-                {project.demoVideoUrl && (
+                {project.demoVideoUrl ? (
                   <div className="mb-3.5 aspect-video w-full overflow-hidden rounded-lg border border-[var(--border-stone)] bg-[var(--bg-subtle)]">
                     <iframe
                       src={project.demoVideoUrl}
@@ -163,6 +163,16 @@ export function HomeSection({
                       className="h-full w-full"
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                       allowFullScreen
+                    />
+                  </div>
+                ) : (
+                  <div className="relative mb-3.5 aspect-video w-full overflow-hidden rounded-lg border border-[var(--border-stone)] bg-[var(--bg-subtle)]">
+                    <Image
+                      src={project.imageUrl || "/images/project-placeholder.svg"}
+                      alt={`${project.title} preview`}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover"
                     />
                   </div>
                 )}
