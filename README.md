@@ -1,88 +1,104 @@
-# 🚀 Modern Multilingual Developer Portfolio
+# Yahya Zini — Personal Portfolio
 
-![Next.js](https://img.shields.io/badge/Next.js-15+-black?style=for-the-badge&logo=next.js)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+> **Salesforce Developer & Full Stack Software Engineer** · *30-second scannable, zero-backend portfolio*
 
-A high-performance, fully responsive, and bilingual (English/French) personal portfolio built with Next.js App Router. This project is engineered with a strict separation of concerns, allowing developers to fully customize the portfolio without touching the core React components.
-
-**🔴 Live Demo:** [https://yahya-portfolio-mu.vercel.app/](https://yahya-portfolio-mu.vercel.app/)
-
----
-
-## ✨ Key Features
-
-* **100% Content-Driven (Markdown & JSON):** The architecture separates the UI from the data. You can completely rewrite the portfolio by simply editing the Markdown (`.md`) files for long-form content and JSON dictionaries for UI elements.
-* **Built-in Internationalization (i18n):** Native URL-based routing for multiple languages (currently `en` and `fr`) with seamless toggling.
-* **Security & Performance:** By leveraging Server Components and static Markdown parsing (`next-mdx-remote`), the site is inherently secure against database injection attacks and incredibly fast (zero database latency).
-* **Native Dark/Light Mode:** Utilizes Tailwind CSS v4 and standard CSS variables for seamless, pure-CSS theme transitions that respect system preferences without relying on heavy client-side JavaScript.
-* **Developer Experience:** Strictly typed with TypeScript, styled with Tailwind Typography for beautiful Markdown rendering, and optimized for SEO.
+![Theme: Warm Cream #F7F5F0](https://img.shields.io/badge/Light_BG-%23F7F5F0-F7F5F0?style=flat-square&labelColor=1E1916&color=F7F5F0)
+![Accent: Burgundy #6E1D2B](https://img.shields.io/badge/Accent-%236E1D2B-6E1D2B?style=flat-square&labelColor=1E1916)
+![Dark: Espresso #14110F](https://img.shields.io/badge/Dark_BG-%2314110F-14110F?style=flat-square&labelColor=1E1916&color=14110F)
+![Next.js 16](https://img.shields.io/badge/Next.js-16-1E1916?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-6E1D2B?style=flat-square)
+![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-1E1916?style=flat-square)
+![Release](https://img.shields.io/badge/Release-v1.0.0-6E1D2B?style=flat-square)
 
 ---
 
-## 🛠️ Tech Stack
+## Overview
 
-* **Framework:** Next.js (App Router)
-* **Styling:** Tailwind CSS v4 + `@tailwindcss/typography`
-* **Content Parsing:** `gray-matter` & `next-mdx-remote`
-* **Language:** TypeScript
-* **Deployment:** Vercel
+A fast, zero-database personal portfolio engineered for quick scanning by hiring managers, technical leads, and collaborators. Content is stored as structured Markdown files with YAML frontmatter under `/content` and rendered via modular Next.js App Router views.
+
+### Visual Identity & Theme Tokens
+
+Styled to match the portrait palette across both **Light** and **Dark** modes (persisted via `localStorage` and toggled in the navigation bar):
+
+| Token Role | Light Mode | Dark Mode | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Page Canvas** | `#F7F5F0` | `#14110F` | Warm paper / deep espresso backdrop |
+| **Card Surface** | `#FFFDF9` | `#1D1816` | Elevated content cards |
+| **Subtle Surface** | `#EFEAE1` | `#28211E` | Badges, code chips, and media frames |
+| **Primary Ink** | `#1E1916` | `#F5F1EA` | High-contrast headings and key copy |
+| **Secondary Ink** | `#574E47` | `#B8AFA4` | Supporting labels and metadata |
+| **Burgundy Accent** | `#6E1D2B` | `#B83B50` | Primary actions, highlights, and accents |
+| **Stone Border** | `#E2DBD0` | `#342B27` | Clean structural dividers |
 
 ---
 
-## ♻️ How to Reuse This Template
+## Pages & Features
 
-This project is designed to be highly reusable. If you want to use this for your own portfolio, you **do not need to rewrite the React code**. 
+- **Home (`/`)**
+  - **Scannable Intro & Portrait:** Location/availability badge, headline, concise impact bullets, and portrait card (`next/image`).
+  - **Direct Contact:** Clickable `mailto:` and `tel:` links paired with profile/social action buttons.
+  - **Featured Projects (Top 3):** Supports either an HTTPS video embed (`demoVideoUrl`) or a preview image (`imageUrl` with `/images/project-placeholder.svg` fallback), plus **Need**, **Build**, **Outcome**, and stack chips.
+  - **Other Projects:** Compact list of additional engineering, mobile, backend, and ML builds.
+  - **Education:** Degrees, institutions, periods, and program notes.
+- **Experience (`/experience`)**
+  - **Role Timeline:** Chronological roles, summaries, key achievements, and stack tags.
+  - **Endorsements (Conditional):** Automatically renders a general **Endorsements** section (with photo, name, role, and quote) once entries are added to `content/endorsements.md`; stays hidden when empty.
+- **Health Check (`/api/health`)**
+  - Returns HTTP `200` with content item counts for container and uptime checks.
 
-### 1. Clone the repository
+---
+
+## Project Structure
+
+```text
+yahya-portfolio/
+├── .github/workflows/ci-dev.yml   # Lint, typecheck, build & Docker CI on dev
+├── content/
+│   ├── profile.md                 # Profile, highlights, education & contact links
+│   ├── projects.md                # Featured (top 3) & other projects
+│   ├── experience.md              # Work experience entries
+│   └── endorsements.md            # General endorsements (hidden when empty)
+├── deploy/
+│   └── production.compose.yml     # Production Compose template
+├── public/images/                 # Portrait & project preview assets
+├── src/
+│   ├── app/                       # App Router pages, layout, globals.css & /api/health
+│   ├── components/                # Navbar, HomeSection & ExperienceSection
+│   ├── models/                    # TypeScript domain interfaces
+│   └── services/                  # Markdown loader, domain services & URL sanitization
+├── Dockerfile                     # Multi-stage standalone build (node:24-alpine)
+└── docker-compose.yml             # Local container orchestration
+```
+
+---
+
+## Quick Start
+
+### Local Development & Production Build
+
 ```bash
-git clone https://github.com/0ZEUS01/yahya-portfolio.git
-cd yahya-portfolio
 npm install
+npm run dev        # Development server at http://localhost:3000
+
+npm run lint
+npx tsc --noEmit
+npm run build
+npm run start      # Standalone production server at http://localhost:3000
 ```
 
-### 2. Update the Content (No coding required!)
-All data is stored in the `src/content/` and `src/dictionaries/` folders.
-* **Profile/Bio:** Edit `src/content/profile/bio-en.md` and `bio-fr.md`.
-* **Projects:** Add new Markdown files inside `src/content/projects/` following the existing frontmatter structure:
-    ```markdown
-    ---
-    title: "Your Project Name"
-    tech: "React, Node.js"
-    type: "Full-stack"
-    ---
-    Your project description goes here...
-    ```
-* **Translations & UI Text:** Update `src/dictionaries/en.json` and `fr.json` to change the Navbar links, Contact info, and Hobbies layout.
-* **Images:** Replace `public/profile.jpg` with your own photo.
-
----
-
-## 💻 Local Development
-
-To run the project locally and watch your Markdown changes render in real-time:
+### Docker Compose
 
 ```bash
-# Start the development server
-npm run dev
+docker compose up -d --build
+curl -fsS http://localhost:3000/api/health
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser. The application will automatically redirect you to the default locale (e.g., `http://localhost:3000/en`).
-
 ---
 
-## 🚀 Deployment
+## Updating Content
 
-This project is optimized for deployment on [Vercel](https://vercel.com/). 
+Edit the Markdown files in `content/`—no database or CMS admin required:
 
-1. Push your code to a GitHub repository.
-2. Go to Vercel and select **"Add New Project"**.
-3. Import your GitHub repository.
-4. Leave all build settings as default (Vercel automatically detects Next.js).
-5. Click **Deploy**.
-
-Every subsequent push to the `main` branch will automatically trigger a new build, instantly updating your live portfolio.
-
----
-*Architected and built by [Yahya Zini](https://github.com/0ZEUS01), Freelance State Software Engineer.*
+1. **`content/projects.md`:** Set `demoVideoUrl` (HTTPS embed URL) or `imageUrl` (e.g., `/images/...`) on top featured projects, and manage `featured: true` / `featured: false` items.
+2. **`content/endorsements.md`:** Add entries under `items:` (`id`, `author`, `role`, `company`, `relationship`, `photoUrl`, `quote`, `date`) to display the Endorsements section on `/experience`.
+3. **`content/profile.md` & `content/experience.md`:** Update bio highlights, education, contact links, and role history.

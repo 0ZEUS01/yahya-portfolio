@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#EFEAE1" />
+  <rect x="24" y="24" width="752" height="402" rx="14" stroke="#E2DBD0" stroke-width="2" fill="#FFFDF9" />
+  <circle cx="400" cy="200" r="34" fill="#6E1D2B" fill-opacity="0.12" />
+  <path d="M392 186L416 200L392 214V186Z" fill="#6E1D2B" />
+  <text x="400" y="262" text-anchor="middle" fill="#1E1916" font-family="sans-serif" font-size="16" font-weight="700">Project Preview</text>
+  <text x="400" y="286" text-anchor="middle" fill="#574E47" font-family="monospace" font-size="12">Demo video / screenshot coming soon</text>
+</svg>

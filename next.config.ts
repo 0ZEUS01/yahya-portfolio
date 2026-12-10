@@ -1,18 +1,29 @@
 import type { NextConfig } from "next";
 
-const config: NextConfig = {
-  images: {
-    remotePatterns: [
+const securityHeaders = [
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "X-Frame-Options", value: "SAMEORIGIN" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  {
+    key: "Permissions-Policy",
+    value: "camera=(), microphone=(), geolocation=()",
+  },
+  {
+    key: "Strict-Transport-Security",
+    value: "max-age=63072000; includeSubDomains; preload",
+  },
+];
+
+const nextConfig: NextConfig = {
+  output: "standalone",
+  async headers() {
+    return [
       {
-        protocol: 'https',
-        hostname: 'res.cloudinary.com',
+        source: "/(.*)",
+        headers: securityHeaders,
       },
-      {
-        protocol: 'https',
-        hostname: 'player.cloudinary.com',
-      }
-    ],
+    ];
   },
 };
 
-export default config;
+export default nextConfig;
