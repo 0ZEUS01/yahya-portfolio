@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Yahya Zini — Personal Portfolio
 
-## Getting Started
+> **Salesforce Developer & Full Stack Software Engineer** · *30-second scannable, zero-backend portfolio*
 
-First, run the development server:
+![Theme: Warm Cream #F7F5F0](https://img.shields.io/badge/Light_BG-%23F7F5F0-F7F5F0?style=flat-square&labelColor=1E1916&color=F7F5F0)
+![Accent: Burgundy #6E1D2B](https://img.shields.io/badge/Accent-%236E1D2B-6E1D2B?style=flat-square&labelColor=1E1916)
+![Dark: Espresso #14110F](https://img.shields.io/badge/Dark_BG-%2314110F-14110F?style=flat-square&labelColor=1E1916&color=14110F)
+![Next.js 16](https://img.shields.io/badge/Next.js-16-1E1916?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-6E1D2B?style=flat-square)
+![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-1E1916?style=flat-square)
+![Release](https://img.shields.io/badge/Release-v1.0.0-6E1D2B?style=flat-square)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## Overview
+
+A fast, zero-database personal portfolio engineered for quick scanning by hiring managers, technical leads, and collaborators. Content is stored as structured Markdown files with YAML frontmatter under `/content` and rendered via modular Next.js App Router views.
+
+### Visual Identity & Theme Tokens
+
+Styled to match the portrait palette across both **Light** and **Dark** modes (persisted via `localStorage` and toggled in the navigation bar):
+
+| Token Role | Light Mode | Dark Mode | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Page Canvas** | `#F7F5F0` | `#14110F` | Warm paper / deep espresso backdrop |
+| **Card Surface** | `#FFFDF9` | `#1D1816` | Elevated content cards |
+| **Subtle Surface** | `#EFEAE1` | `#28211E` | Badges, code chips, and media frames |
+| **Primary Ink** | `#1E1916` | `#F5F1EA` | High-contrast headings and key copy |
+| **Secondary Ink** | `#574E47` | `#B8AFA4` | Supporting labels and metadata |
+| **Burgundy Accent** | `#6E1D2B` | `#B83B50` | Primary actions, highlights, and accents |
+| **Stone Border** | `#E2DBD0` | `#342B27` | Clean structural dividers |
+
+---
+
+## Pages & Features
+
+- **Home (`/`)**
+  - **Scannable Intro & Portrait:** Location/availability badge, headline, concise impact bullets, and portrait card (`next/image`).
+  - **Direct Contact:** Clickable `mailto:` and `tel:` links paired with profile/social action buttons.
+  - **Featured Projects (Top 3):** Supports either an HTTPS video embed (`demoVideoUrl`) or a preview image (`imageUrl` with `/images/project-placeholder.svg` fallback), plus **Need**, **Build**, **Outcome**, and stack chips.
+  - **Other Projects:** Compact list of additional engineering, mobile, backend, and ML builds.
+  - **Education:** Degrees, institutions, periods, and program notes.
+- **Experience (`/experience`)**
+  - **Role Timeline:** Chronological roles, summaries, key achievements, and stack tags.
+  - **Endorsements (Conditional):** Automatically renders a general **Endorsements** section (with photo, name, role, and quote) once entries are added to `content/endorsements.md`; stays hidden when empty.
+- **Health Check (`/api/health`)**
+  - Returns HTTP `200` with content item counts for container and uptime checks.
+
+---
+
+## Project Structure
+
+```text
+yahya-portfolio/
+├── .github/workflows/ci-dev.yml   # Lint, typecheck, build & Docker CI on dev
+├── content/
+│   ├── profile.md                 # Profile, highlights, education & contact links
+│   ├── projects.md                # Featured (top 3) & other projects
+│   ├── experience.md              # Work experience entries
+│   └── endorsements.md            # General endorsements (hidden when empty)
+├── deploy/
+│   └── production.compose.yml     # Production Compose template
+├── public/images/                 # Portrait & project preview assets
+├── src/
+│   ├── app/                       # App Router pages, layout, globals.css & /api/health
+│   ├── components/                # Navbar, HomeSection & ExperienceSection
+│   ├── models/                    # TypeScript domain interfaces
+│   └── services/                  # Markdown loader, domain services & URL sanitization
+├── Dockerfile                     # Multi-stage standalone build (node:24-alpine)
+└── docker-compose.yml             # Local container orchestration
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quick Start
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Local Development & Production Build
 
-## Learn More
+```bash
+npm install
+npm run dev        # Development server at http://localhost:3000
 
-To learn more about Next.js, take a look at the following resources:
+npm run lint
+npx tsc --noEmit
+npm run build
+npm run start      # Standalone production server at http://localhost:3000
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Docker Compose
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+docker compose up -d --build
+curl -fsS http://localhost:3000/api/health
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Updating Content
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Edit the Markdown files in `content/`—no database or CMS admin required:
+
+1. **`content/projects.md`:** Set `demoVideoUrl` (HTTPS embed URL) or `imageUrl` (e.g., `/images/...`) on top featured projects, and manage `featured: true` / `featured: false` items.
+2. **`content/endorsements.md`:** Add entries under `items:` (`id`, `author`, `role`, `company`, `relationship`, `photoUrl`, `quote`, `date`) to display the Endorsements section on `/experience`.
+3. **`content/profile.md` & `content/experience.md`:** Update bio highlights, education, contact links, and role history.
