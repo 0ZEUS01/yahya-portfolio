@@ -7,7 +7,7 @@ items:
     featured: true
     demoVideoUrl: ""
     repoUrl: ""
-    liveUrl: ""
+    imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777905386/f95a3086-ac9f-4d3b-800c-817769b5fa7e.png"
     problem: "Manual lead-to-policy steps and slow claim handling."
     solution: "Built Apex triggers, LWC UI, Salesforce Flows, and an Agentforce assistant across Sales, Service, Experience, and Data Clouds."
     impact: "Automates lead conversion, claim routing, customer self-service, and 24/7 claim guidance."
@@ -24,7 +24,7 @@ items:
     featured: true
     demoVideoUrl: ""
     repoUrl: ""
-    liveUrl: ""
+    imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777905677/5f543a04-44fb-429c-8815-faf561b95de3.png"
     problem: "Scattered technical files without granular access control or fast in-browser viewing."
     solution: "Engineered folder hierarchies, role-based permissions, and integrated document previews with Angular, Spring Boot, and PostgreSQL."
     impact: "Deployed on CID's internal server so teams manage and preview files securely."
@@ -35,10 +35,27 @@ items:
       - "Java"
       - "JavaScript"
 
+  - id: "fleet-management-system"
+    title: "Fleet Management System"
+    tagline: "Native Android in-car app + Angular admin portal for HB Tech Services"
+    featured: true
+    imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777910442/41e24ef2-75d7-4535-b538-5d623d035d66.png"
+    problem: "Tracking vehicles and scheduling maintenance across field operations."
+    solution: "Paired an Android Studio / Java vehicle app with an Angular portal and Spring Boot + SQL Server backend."
+    impact: "Centralizes live fleet monitoring, driver reporting, and automated maintenance schedules."
+    stack:
+      - "Android Studio"
+      - "Java"
+      - "Angular"
+      - "Spring Boot"
+      - "SQL Server"
+
+  # --- Other Projects ---
+
   - id: "retail-pos-desktop"
     title: "Retail POS Desktop System"
     tagline: "Commercialized Windows POS & live inventory system for local shops"
-    featured: true
+    featured: false
     demoVideoUrl: ""
     repoUrl: ""
     liveUrl: ""
@@ -49,21 +66,6 @@ items:
       - ".NET"
       - "SQL Server"
       - "C#"
-
-  # --- Other Projects ---
-  - id: "fleet-management-system"
-    title: "Fleet Management System"
-    tagline: "Native Android in-car app + Angular admin portal for HB Tech Services"
-    featured: false
-    problem: "Tracking vehicles and scheduling maintenance across field operations."
-    solution: "Paired an Android Studio / Java vehicle app with an Angular portal and Spring Boot + SQL Server backend."
-    impact: "Centralizes live fleet monitoring, driver reporting, and automated maintenance schedules."
-    stack:
-      - "Android Studio"
-      - "Java"
-      - "Angular"
-      - "Spring Boot"
-      - "SQL Server"
 
   - id: "kozinti-recipe-app"
     title: "Kozinti Recipe App"
