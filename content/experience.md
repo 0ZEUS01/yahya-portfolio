@@ -15,7 +15,7 @@ items:
   - id: "devtospace"
     role: "Salesforce Developer"
     company: "DevToSpace"
-    location: "Remote"
+    location: "Remote · Internship"
     period: "Jan. 2026 – May 2026"
     endorsementId: "placeholder-senior-2"
     summary: "Built custom REST API integrations and improved backend data synchronization to maintain accurate CRM records. Supported Salesforce development and administration tasks, customizing workflows and features to match business needs."
@@ -27,18 +27,18 @@ items:
   - id: "arkx-talent-solutions"
     role: "Salesforce Developer"
     company: "Ark-x Talent Solutions"
-    location: "Rabat, Morocco"
+    location: "Rabat, Morocco · Internship"
     period: "Sept. 2025 – Dec. 2025"
-    summary: "Designed and delivered a comprehensive Salesforce insurance management system covering the full customer lifecycle, from client onboarding to claim tracking and approval. Implemented custom Apex logic, LWC interfaces, and Sales/Service Cloud automation."
+    summary: "Built the inspection form for a Salesforce insurance platform as part of a team."
     achievements:
-      - "Designed and delivered a comprehensive Salesforce insurance management system covering the full customer lifecycle, from client onboarding to claim tracking and approval."
-      - "Implemented custom Apex logic, Lightning Web Components (LWC), and Sales/Service Cloud automation."
-    stack: ["Salesforce (Sales Cloud, Service Cloud)", "Apex", "LWC", "Administration", "Automation Workflows"]
+      - "Worked with a team to build a Salesforce platform for managing insurance contracts and claims."
+      - "Developed a Lightning Web Component that lets field experts record findings, attach photos and PDFs, and submit reports for approval."
+    stack: ["Salesforce", "Lightning Web Components", "Apex", "Salesforce Flow"]
 
   - id: "cid-recent"
     role: "Software Engineer"
     company: "CID"
-    location: "Sala Al Jadida, Morocco"
+    location: "Sala Al Jadida, Morocco · Internship"
     period: "Mar. 2025 – Jul. 2025"
     summary: "Developed a secure document management platform with real-time file sharing for 200+ users, interactive analytics dashboards, and optimized backend database queries."
     achievements:
@@ -50,7 +50,7 @@ items:
   - id: "cid-earlier"
     role: "Software Engineer"
     company: "CID"
-    location: "Sala Al Jadida, Morocco"
+    location: "Sala Al Jadida, Morocco · Internship"
     period: "Jul. 2024 – Sept. 2024"
     summary: "Built a full-stack project progress tracking web application with strict Role-Based Access Control (RBAC) and Git version control."
     achievements:
@@ -73,7 +73,7 @@ items:
   - id: "hb-tech-services"
     role: "Software Engineer"
     company: "HB Tech Services"
-    location: "Rabat, Morocco"
+    location: "Rabat, Morocco · Internship"
     period: "June 2023 – Sept. 2023"
     summary: "Built a web portal and Android mobile app for centralized vehicle fleet and automated maintenance management."
     achievements:

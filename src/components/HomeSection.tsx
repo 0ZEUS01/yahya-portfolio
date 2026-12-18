@@ -170,6 +170,9 @@ export function HomeSection({
               <p className="muted mt-1 text-sm">
                 {e.institution.split(" (")[0]}
               </p>
+              {e.notes && (
+                <p className="mt-2 text-sm leading-relaxed">{e.notes}</p>
+              )}
             </div>
           ))}
         </div>

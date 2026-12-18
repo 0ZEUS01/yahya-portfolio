@@ -3,14 +3,14 @@ items:
   # --- Top 3 Featured Projects (Short Demo Videos) ---
   - id: "arkx-insurance"
     title: "ARKx Insurance"
-    tagline: "Full-lifecycle insurance & 24/7 Agentforce claim management"
+    tagline: "Salesforce insurance claims from initial filing to report approval"
     featured: true
     demoVideoUrl: ""
     repoUrl: ""
     imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777905386/f95a3086-ac9f-4d3b-800c-817769b5fa7e.png"
-    problem: "Manual lead-to-policy steps and slow claim handling."
-    solution: "Built Apex triggers, LWC UI, Salesforce Flows, and an Agentforce assistant across Sales, Service, Experience, and Data Clouds."
-    impact: "Automates lead conversion, claim routing, customer self-service, and 24/7 claim guidance."
+    problem: "Agents need to identify the right policy and pass the claim details to a field expert for inspection."
+    solution: "Our team linked each claim to its policy and brought inspection notes and attachments together in a single report."
+    impact: "Reviewers can open the report and supporting files directly from the claim before approving it."
     stack:
       - "Apex"
       - "LWC"
@@ -176,7 +176,7 @@ items:
 
   - id: "academic-management-platform"
     title: "Academic Management Platform"
-    tagline: "Role-based freelance school system for tuition, payroll & classes"
+    tagline: "Role-based school system for tuition, payroll & classes"
     featured: false
     problem: "Tutoring schools needed separate workflows for finance, staff, and schedules."
     solution: "Developed a Django, Python, and SQL Server web app with tailored role dashboards."

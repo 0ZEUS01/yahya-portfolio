@@ -13,7 +13,7 @@
         "degree": "Master spécialisé en intelligence artificielle et technologies industrielles",
         "institution": "ENSA Kénitra (École nationale des sciences appliquées de Kénitra)",
         "period": "Sept. 2026 – juin 2028",
-        "notes": "Cours le samedi et le dimanche uniquement. Disponible à temps plein en semaine."
+        "notes": "Formation à temps partiel, le week-end uniquement. Disponible à temps plein en semaine."
       },
       {
         "degree": "Diplôme d’ingénieur d’État en informatique et réseaux (bac+5, option MIAGE)",
@@ -31,10 +31,10 @@
   "projects": {
     "arkx-insurance": {
       "title": "ARKx Insurance",
-      "tagline": "Gestion des contrats d’assurance et assistance aux assurés 24 h/24 avec Agentforce",
-      "problem": "La souscription exigeait de nombreuses saisies manuelles et le traitement des sinistres était lent.",
-      "solution": "J’ai développé des déclencheurs Apex, des interfaces LWC, des flux Salesforce et un assistant Agentforce sur Sales, Service, Experience et Data Cloud.",
-      "impact": "La plateforme convertit les prospects, oriente les déclarations et guide les assurés en libre-service à toute heure."
+      "tagline": "Suivi des sinistres sur Salesforce, de la déclaration à la validation du rapport",
+      "problem": "Les agents doivent retrouver le contrat concerné et transmettre aux experts les informations nécessaires à la visite.",
+      "solution": "Notre équipe a relié chaque sinistre à un contrat et regroupé les observations et les pièces jointes dans un rapport d’expertise.",
+      "impact": "Le responsable peut consulter le rapport et ses justificatifs depuis le dossier du sinistre avant de le valider."
     },
     "cid-doc-platform": {
       "title": "Plateforme de gestion documentaire",
@@ -88,7 +88,7 @@
     },
     "academic-management-platform": {
       "title": "Gestion scolaire",
-      "tagline": "Projet freelance de gestion des frais de scolarité, de la paie et des classes avec accès par rôle"
+      "tagline": "Gestion des frais de scolarité, de la paie et des classes avec accès par rôle"
     },
     "shopify-storefront": {
       "title": "Boutique Shopify",
@@ -110,7 +110,7 @@
     },
     "devtospace": {
       "role": "Développeur Salesforce",
-      "location": "À distance",
+      "location": "À distance · Stage",
       "period": "Janv. 2026 – mai 2026",
       "summary": "J’ai adapté le CRM aux besoins métier et amélioré la fiabilité de ses données.",
       "achievements": [
@@ -127,24 +127,18 @@
     },
     "arkx-talent-solutions": {
       "role": "Développeur Salesforce",
-      "location": "Rabat, Maroc",
+      "location": "Rabat, Maroc · Stage",
       "period": "Sept. 2025 – déc. 2025",
-      "summary": "J’ai conçu et livré une solution de gestion des assurances sur Salesforce.",
+      "summary": "J’ai développé le formulaire d’expertise d’une plateforme de gestion des sinistres sur Salesforce.",
       "achievements": [
-        "J’ai couvert le parcours client de la souscription au suivi et à la validation des sinistres.",
-        "J’ai développé la logique métier en Apex et les interfaces en LWC, puis automatisé les processus dans Sales Cloud et Service Cloud."
+        "J’ai participé au développement en équipe d’une plateforme Salesforce de gestion des contrats d’assurance et des sinistres.",
+        "J’ai créé un formulaire avec Lightning Web Components pour permettre aux experts de saisir leurs observations, de joindre des photos et des PDF et de soumettre leur rapport pour validation."
       ],
-      "stack": [
-        "Salesforce (Sales Cloud, Service Cloud)",
-        "Apex",
-        "LWC",
-        "Administration",
-        "Automatisation des processus"
-      ]
+      "stack": ["Salesforce", "Lightning Web Components", "Apex", "Salesforce Flow"]
     },
     "cid-recent": {
       "role": "Ingénieur logiciel",
-      "location": "Sala Al Jadida, Maroc",
+      "location": "Sala Al Jadida, Maroc · Stage",
       "period": "Mars 2025 – juil. 2025",
       "summary": "J’ai développé une plateforme sécurisée de gestion documentaire et des tableaux de bord interactifs.",
       "achievements": [
@@ -155,7 +149,7 @@
     },
     "cid-earlier": {
       "role": "Ingénieur logiciel",
-      "location": "Sala Al Jadida, Maroc",
+      "location": "Sala Al Jadida, Maroc · Stage",
       "period": "Juil. 2024 – sept. 2024",
       "summary": "J’ai développé une application web full stack de suivi de projets avec gestion de versions sous Git.",
       "achievements": [
@@ -175,7 +169,7 @@
     },
     "hb-tech-services": {
       "role": "Ingénieur logiciel",
-      "location": "Rabat, Maroc",
+      "location": "Rabat, Maroc · Stage",
       "period": "Juin 2023 – sept. 2023",
       "summary": "J’ai développé une solution de gestion de flotte et de planification des opérations d’entretien.",
       "achievements": [
