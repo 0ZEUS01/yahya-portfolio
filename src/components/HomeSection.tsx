@@ -17,12 +17,22 @@ export function HomeSection({
   const fr = lang === "fr";
   const cv = getCV(lang);
   const skills = [
-    ["Salesforce", "Apex, LWC, SOQL, Flow, Agentforce"],
-    ["Back-end", "Java, Spring Boot, Python, FastAPI, Node.js"],
+    [
+      fr ? "Langages" : "Languages",
+      "Java, JavaScript, TypeScript, Python, PHP, C#, SQL",
+    ],
+    ["Back-end", "Spring Boot, FastAPI, Node.js, .NET"],
     ["Front-end", "Angular, React, Next.js, TypeScript"],
     [
       fr ? "Bases de données" : "Databases",
       "PostgreSQL, SQL Server, MySQL, MongoDB",
+    ],
+    ["CMS & e-commerce", "WordPress, Shopify, Liquid, Shopify CLI"],
+    ["CRM", "Salesforce, Apex, LWC, SOQL, Flow, Agentforce"],
+    [
+      "API",
+      "REST, " +
+        (fr ? "synchronisation des données" : "data synchronization"),
     ],
     ["DevOps", "Docker, Linux, Git, GitHub Actions"],
     [
@@ -57,8 +67,8 @@ export function HomeSection({
           </p>
           <p className="muted mt-5 max-w-xl leading-relaxed">
             {fr
-              ? "Chez Tanz der Kulturen e.V., j’administre Salesforce et le site WordPress. Je développe aussi des applications métier et des outils d’IA qui fonctionnent en local."
-              : "I manage Salesforce and the WordPress site at Tanz der Kulturen e.V. I also build business applications and tools for running AI models locally."}
+              ? "Je développe des applications web et des boutiques en ligne, et je relie des systèmes métier par API. Chez Tanz der Kulturen e.V., je maintiens le site et j’accompagne les nouveaux stagiaires."
+              : "I build web applications, connect business systems through APIs and develop e-commerce storefronts. At Tanz der Kulturen e.V., I maintain the website and guide new interns."}
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <a className="btn primary" href="#projects">
@@ -84,28 +94,6 @@ export function HomeSection({
             )}
           </div>
         </div>
-      </section>
-      <section
-        aria-label="Salesforce certifications"
-        className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3 border-y border-[var(--border-stone)] py-5"
-      >
-        <h2 className="font-mono text-xs tracking-wide uppercase">
-          {fr ? "Certifications Salesforce" : "Salesforce certifications"}
-        </h2>
-        {["Platform Developer I", "Agentforce Specialist"].map((label) => (
-          <span
-            className="flex items-center gap-2 text-sm font-bold"
-            key={label}
-          >
-            <span
-              aria-hidden
-              className="accent grid size-6 place-items-center rounded-full bg-[var(--bg-subtle)]"
-            >
-              ✓
-            </span>
-            {label}
-          </span>
-        ))}
       </section>
       <section id="projects" className="block-section">
         <h2>{fr ? "Projets à la une" : "Featured projects"}</h2>
@@ -157,6 +145,25 @@ export function HomeSection({
             </div>
           ))}
         </dl>
+      </section>
+      <section className="block-section">
+        <h2>{fr ? "Certifications et cours" : "Certifications and courses"}</h2>
+        <ul className="mt-5 grid gap-3 text-sm sm:grid-cols-2">
+          {[
+            "Salesforce Platform Developer I",
+            "Salesforce Certified Agentforce Specialist",
+            "Building Scalable Java Microservices · Google Cloud",
+            "Java and Object-Oriented Programming · University of Pennsylvania",
+            "Python for Everybody · University of Michigan",
+          ].map((label) => (
+            <li key={label} className="flex items-baseline gap-2">
+              <span className="accent" aria-hidden="true">
+                ✓
+              </span>
+              {label}
+            </li>
+          ))}
+        </ul>
       </section>
       <ProjectList projects={otherProjects} lang={lang} />
       <section className="block-section">

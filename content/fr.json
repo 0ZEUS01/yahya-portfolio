@@ -1,8 +1,8 @@
 {
   "profile": {
-    "headline": "Développeur Salesforce et ingénieur logiciel full stack",
+    "headline": "Ingénieur logiciel",
     "location": "Kénitra, Maroc",
-    "availability": "Disponible pour un poste d’ingénieur full stack, de développeur ou d’administrateur Salesforce",
+    "availability": "Disponible pour un poste en développement logiciel",
     "highlights": [
       "Ingénieur d’État (bac+5) en informatique et réseaux, titulaire de deux certifications Salesforce (Platform Developer I et Agentforce Specialist).",
       "Je développe des applications web fiables, optimise les performances du back-end et sécurise les systèmes en production.",
@@ -97,20 +97,24 @@
     "academic-management-platform": {
       "title": "Gestion scolaire",
       "tagline": "Projet freelance de gestion des frais de scolarité, de la paie et des classes avec accès par rôle"
+    },
+    "shopify-storefront": {
+      "title": "Boutique Shopify",
+      "tagline": "Sections Liquid réutilisables et pages produit adaptées au mobile. Configuration des collections, des stocks et des applications tierces."
     }
   },
   "experiences": {
     "tanz-der-kulturen": {
       "role": "Ingénieur logiciel",
-      "location": "À distance",
+      "location": "À distance · Stage",
       "period": "Juin 2026 – aujourd’hui",
-      "summary": "J’administre Salesforce et le site WordPress de l’association au sein d’une équipe internationale.",
+      "summary": "Maintenance du site, coordination du développement et administration du CRM.",
       "achievements": [
-        "Je gère les utilisateurs, automatise les processus et veille à la qualité des données Salesforce.",
-        "Je sécurise et optimise le site en production et résous les incidents techniques liés au site et à la base de données.",
-        "Je facilite les échanges entre les équipes techniques et les autres métiers dans plusieurs langues."
+        "J’accompagne les nouveaux stagiaires et coordonne leurs tâches de développement sur le site de l’association.",
+        "Je maintiens et sécurise le site WordPress en production et résous les incidents PHP et MySQL.",
+        "J’administre les comptes Salesforce, automatise les processus et veille à la qualité des données au sein d’une équipe internationale."
       ],
-      "stack": ["Administration Salesforce", "Flows", "Gestion des données", "WordPress", "PHP", "MySQL", "Git", "GitHub"]
+      "stack": ["WordPress", "PHP", "MySQL", "Salesforce", "Flow", "Git"]
     },
     "devtospace": {
       "role": "Développeur Salesforce",
@@ -121,7 +125,13 @@
         "J’ai créé des intégrations par API REST et amélioré la synchronisation des données côté serveur.",
         "J’ai participé à l’administration de Salesforce et personnalisé les processus et fonctionnalités."
       ],
-      "stack": ["Développement et administration Salesforce", "Apex", "API REST", "Intégration CRM", "Synchronisation des données"]
+      "stack": [
+        "Développement et administration Salesforce",
+        "Apex",
+        "API REST",
+        "Intégration CRM",
+        "Synchronisation des données"
+      ]
     },
     "arkx-talent-solutions": {
       "role": "Développeur Salesforce",
@@ -132,7 +142,13 @@
         "J’ai couvert le parcours client de la souscription au suivi et à la validation des sinistres.",
         "J’ai développé la logique métier en Apex et les interfaces en LWC, puis automatisé les processus dans Sales Cloud et Service Cloud."
       ],
-      "stack": ["Salesforce (Sales Cloud, Service Cloud)", "Apex", "LWC", "Administration", "Automatisation des processus"]
+      "stack": [
+        "Salesforce (Sales Cloud, Service Cloud)",
+        "Apex",
+        "LWC",
+        "Administration",
+        "Automatisation des processus"
+      ]
     },
     "cid-recent": {
       "role": "Ingénieur logiciel",
@@ -155,7 +171,15 @@
         "J’ai limité l’accès aux données sensibles selon le rôle de chaque utilisateur.",
         "J’ai travaillé avec les équipes métier pour concevoir une interface simple à utiliser."
       ],
-      "stack": ["Java", "Spring Boot", "Angular", "PostgreSQL", "Contrôle d’accès par rôle (RBAC)", "Git", "Jira"]
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "PostgreSQL",
+        "Contrôle d’accès par rôle (RBAC)",
+        "Git",
+        "Jira"
+      ]
     },
     "hb-tech-services": {
       "role": "Ingénieur logiciel",

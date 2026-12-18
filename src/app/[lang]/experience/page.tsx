@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: LocaleProps) {
       ? "Expérience professionnelle — Yahya Zini"
       : "Work experience — Yahya Zini",
     lang === "fr"
-      ? "Mon parcours en développement logiciel et administration Salesforce."
-      : "My work in software engineering and Salesforce administration.",
+      ? "Mon parcours en développement logiciel, intégration d’API et e-commerce."
+      : "My work in software engineering, API integration and e-commerce.",
   );
 }
 export default async function Experience({ params }: LocaleProps) {
@@ -21,6 +21,7 @@ export default async function Experience({ params }: LocaleProps) {
   return (
     <main id="main">
       <ExperienceSection
+        shopify={data.otherProjects.find((p) => p.id === "shopify-storefront")}
         lang={lang}
         experiences={data.experiences}
         endorsements={data.endorsements}

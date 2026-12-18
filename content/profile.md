@@ -1,9 +1,9 @@
 ---
 name: "Yahya Zini"
-headline: "Salesforce Developer & Full Stack Software Engineer"
+headline: "Software Engineer"
 photoUrl: "/images/photo.png"
-location: "Kenitra, Morocco"
-availability: "Open to Full Stack Software Engineer, Salesforce Developer & Salesforce Administrator Roles"
+location: "Kénitra, Morocco"
+availability: "Open to software engineering roles"
 education:
   - degree: "Specialized Master's Degree (Part-Time Weekend Program) in Artificial Intelligence & Industrial Technologies"
     institution: "ENSA Kénitra (École Nationale des Sciences Appliquées - Kénitra)"

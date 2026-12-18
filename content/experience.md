@@ -3,15 +3,14 @@ items:
   - id: "tanz-der-kulturen"
     role: "Software Engineer"
     company: "Tanz der Kulturen e.V."
-    location: "Remote"
+    location: "Remote · Internship"
     period: "June 2026 – Present"
-    endorsementId: "placeholder-manager-1"
-    summary: "Administration and maintenance of the organization's Salesforce environment, including user management, workflow automation, and data integrity. Management, security, and optimization of the production WordPress website while collaborating across an international, multicultural team."
+    summary: "Maintain the website, coordinate development tasks and support the CRM."
     achievements:
-      - "Maintain and administer the organization's Salesforce environment, handling user management, workflow automation, and data integrity to support daily operations."
-      - "Manage, secure, and optimize the production WordPress website, keeping performance stable and resolving technical and database issues."
-      - "Work closely with an international, multicultural team across different languages, keeping communication clear between technical and non-technical colleagues."
-    stack: ["Salesforce Administration", "Flows", "Data Management", "WordPress", "PHP", "MySQL", "Git", "GitHub"]
+      - "Guide new interns and coordinate their development tasks on the association’s website."
+      - "Maintain and secure the production WordPress site and troubleshoot PHP and MySQL issues."
+      - "Administer Salesforce accounts, automate workflows and maintain data quality for an international team."
+    stack: ["WordPress", "PHP", "MySQL", "Salesforce", "Flow", "Git"]
 
   - id: "devtospace"
     role: "Salesforce Developer"

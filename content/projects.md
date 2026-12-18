@@ -45,6 +45,12 @@ items:
       - "Java"
       - "JavaScript"
 
+  - id: "shopify-storefront"
+    title: "Shopify storefront"
+    tagline: "Built reusable Liquid sections and responsive product pages. Configured collections, inventory and third-party apps."
+    featured: false
+    stack: ["Shopify", "Liquid", "JavaScript", "HTML", "CSS", "Shopify CLI"]
+
   - id: "fleet-management-system"
     title: "Fleet Management System"
     tagline: "Native Android in-car app + Angular admin portal for HB Tech Services"

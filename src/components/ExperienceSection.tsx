@@ -1,16 +1,18 @@
 import type { Locale } from "@/locale";
 import Image from "next/image";
-import type { Endorsement, Experience } from "@/models";
+import type { Endorsement, Experience, Project } from "@/models";
 
 interface ExperienceSectionProps {
   lang: Locale;
   experiences: Experience[];
+  shopify?: Project;
   endorsements: Endorsement[];
 }
 
 export function ExperienceSection({
   lang,
   experiences,
+  shopify,
   endorsements,
 }: ExperienceSectionProps) {
   const fr = lang === "fr";
@@ -70,6 +72,22 @@ export function ExperienceSection({
         ))}
       </div>
 
+      {shopify && (
+        <section className="block-section">
+          <h2>{fr ? "Projet e-commerce" : "E-commerce project"}</h2>
+          <article className="panel mt-5 p-5">
+            <h3 className="font-bold">{shopify.title}</h3>
+            <p className="muted mt-2 text-sm">{shopify.tagline}</p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {shopify.stack.map((t) => (
+                <span className="chip" key={t}>
+                  {t}
+                </span>
+              ))}
+            </div>
+          </article>
+        </section>
+      )}
       {/* General Endorsements Section Under Experiences */}
       {endorsements.length > 0 && (
         <div id="endorsements" className="mt-14">

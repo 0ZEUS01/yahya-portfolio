@@ -16,8 +16,8 @@ export function Footer({ profile, fr }: { profile: Profile; fr: boolean }) {
         </h2>
         <p className="mt-3 text-sm text-[#f0dcd9]">
           {fr
-            ? "Disponible pour des postes en développement logiciel et Salesforce."
-            : "Open to software engineering and Salesforce roles."}
+            ? "Disponible pour un poste en développement logiciel."
+            : "Open to software engineering roles."}
         </p>
         {email && (
           <div className="mt-6 flex flex-wrap items-center gap-3">

@@ -10,8 +10,8 @@ export async function generateMetadata({ params }: LocaleProps) {
     "",
     profile.name + " — " + profile.headline,
     lang === "fr"
-      ? "Découvrez mes projets Salesforce, web et IA, mes certifications et ma formation."
-      : "Explore my Salesforce, web and local AI projects, certifications and education.",
+      ? "Découvrez mes projets web, e-commerce, CRM et IA, mes certifications et ma formation."
+      : "Explore my web, e-commerce, CRM and local AI projects, certifications and education.",
   );
 }
 export default async function Home({ params }: LocaleProps) {
