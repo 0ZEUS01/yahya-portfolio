@@ -25,6 +25,7 @@ items:
     featured: true
     demoVideoUrl:
       en: "/videos/en/cid.mp4"
+      fr: "/videos/fr/cid.mp4"
     repoUrl: ""
     problem: "Scattered technical files without granular access control or fast in-browser viewing."
     solution: "Engineered folder hierarchies, role-based permissions, and integrated document previews with Angular, Spring Boot, and PostgreSQL."
