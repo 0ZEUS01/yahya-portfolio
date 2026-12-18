@@ -42,3 +42,7 @@ pre,
 .font-mono {
   font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
 }
+
+html:has(dialog:modal) {
+  overflow: hidden;
+}

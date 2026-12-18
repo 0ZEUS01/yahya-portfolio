@@ -28,6 +28,8 @@ export function sanitizeEmbedUrl(rawUrl: unknown): string | undefined {
     return undefined;
   }
 
+  if (/^\/(?!\/).*\.(mp4|webm|ogv)(?:[?#]|$)/i.test(value)) return value;
+
   try {
     const parsed = new URL(value);
     if (parsed.protocol === "https:") {

@@ -34,13 +34,15 @@ Styled to match the portrait palette across both **Light** and **Dark** modes (p
 
 ## Pages & Features
 
-- **Home (`/`)**
+The language switch keeps the current page. Legacy links to `/` and `/experience` redirect to English. Edit French copy in `content/fr.json` using the same project and experience IDs as in the Markdown files. Untranslated entries fall back to English. Both languages use the same media and contact links.
+
+- **Home (`/en`, `/fr`)**
   - **Scannable Intro & Portrait:** Location/availability badge, headline, concise impact bullets, and portrait card (`next/image`).
   - **Direct Contact:** Clickable `mailto:` and `tel:` links paired with profile/social action buttons.
-  - **Featured Projects (Top 3):** Supports either an HTTPS video embed (`demoVideoUrl`) or a preview image (`imageUrl` with `/images/project-placeholder.svg` fallback), plus **Need**, **Build**, **Outcome**, and stack chips.
+  - **Featured Projects (Top 3):** Opens a viewer at 80% of viewport width and height. Click outside, select × or press Escape to close. Supports video (`demoVideoUrl`) or a preview image (`imageUrl` with `/images/project-placeholder.svg` fallback), plus **Need**, **Build**, **Outcome**, and stack chips.
   - **Other Projects:** Compact list of additional engineering, mobile, backend, and ML builds.
   - **Education:** Degrees, institutions, periods, and program notes.
-- **Experience (`/experience`)**
+- **Experience (`/en/experience`, `/fr/experience`)**
   - **Role Timeline:** Chronological roles, summaries, key achievements, and stack tags.
   - **Endorsements (Conditional):** Automatically renders a general **Endorsements** section (with photo, name, role, and quote) once entries are added to `content/endorsements.md`; stays hidden when empty.
 - **Health Check (`/api/health`)**
@@ -99,6 +101,6 @@ curl -fsS http://localhost:3000/api/health
 
 Edit the Markdown files in `content/`—no database or CMS admin required:
 
-1. **`content/projects.md`:** Set `demoVideoUrl` (HTTPS embed URL) or `imageUrl` (e.g., `/images/...`) on top featured projects, and manage `featured: true` / `featured: false` items.
+1. **`content/projects.md`:** Set `demoVideoUrl` (HTTPS embed URL or a local or HTTPS MP4, WebM or OGV file) or `imageUrl` (e.g., `/images/...`) on top featured projects, and manage `featured: true` / `featured: false` items.
 2. **`content/endorsements.md`:** Add entries under `items:` (`id`, `author`, `role`, `company`, `relationship`, `photoUrl`, `quote`, `date`) to display the Endorsements section on `/experience`.
 3. **`content/profile.md` & `content/experience.md`:** Update bio highlights, education, contact links, and role history.
