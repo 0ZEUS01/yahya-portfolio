@@ -11,6 +11,12 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      { source: "/", destination: "/en", permanent: true },
+      { source: "/experience", destination: "/en/experience", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

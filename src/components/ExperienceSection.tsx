@@ -1,24 +1,28 @@
+import type { Locale } from "@/locale";
 import Image from "next/image";
 import type { Endorsement, Experience } from "@/models";
 
 interface ExperienceSectionProps {
+  lang: Locale;
   experiences: Experience[];
   endorsements: Endorsement[];
 }
 
 export function ExperienceSection({
+  lang,
   experiences,
   endorsements,
 }: ExperienceSectionProps) {
+  const fr = lang === "fr";
   return (
     <section id="experience" className="mx-auto max-w-5xl px-6 py-12">
       {/* Experiences */}
       <div className="flex flex-wrap items-baseline justify-between gap-4">
         <h1 className="text-2xl font-extrabold tracking-tight text-[var(--ink-primary)] sm:text-3xl">
-          Experience
+          {fr ? "Expérience" : "Experience"}
         </h1>
         <span className="font-mono text-xs text-[var(--ink-secondary)]">
-          Roles, Impact & Stack
+          {fr ? "Postes, résultats et technologies" : "Roles, Impact & Stack"}
         </span>
       </div>
 
@@ -72,10 +76,10 @@ export function ExperienceSection({
         <div id="endorsements" className="mt-14">
           <div className="flex flex-wrap items-baseline justify-between gap-4">
             <h2 className="text-xl font-extrabold tracking-tight text-[var(--ink-primary)]">
-              Endorsements
+              {fr ? "Recommandations" : "Endorsements"}
             </h2>
             <span className="font-mono text-xs text-[var(--ink-secondary)]">
-              Feedback from Colleagues & Managers
+              {fr ? "Avis de collègues et de responsables" : "Feedback from Colleagues & Managers"}
             </span>
           </div>
 

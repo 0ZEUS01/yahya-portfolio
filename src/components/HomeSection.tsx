@@ -1,7 +1,10 @@
+import { ProjectMedia } from "./ProjectMedia";
+import type { Locale } from "@/locale";
 import Image from "next/image";
 import type { Profile, Project } from "@/models";
 
 interface HomeSectionProps {
+  lang: Locale;
   profile: Profile;
   featuredProjects: Project[];
   otherProjects: Project[];
@@ -18,10 +21,12 @@ function extractPhone(url: string): string | null {
 }
 
 export function HomeSection({
+  lang,
   profile,
   featuredProjects,
   otherProjects,
 }: HomeSectionProps) {
+  const fr = lang === "fr";
   const emailLink = profile.socials.find((s) => s.url.startsWith("mailto:"));
   const phoneLink = profile.socials.find((s) => s.url.startsWith("tel:"));
   const buttonLinks = profile.socials.filter(
@@ -59,12 +64,9 @@ export function HomeSection({
           </ul>
 
           <p className="border-l-2 border-[var(--accent-burgundy)] pl-3.5 text-sm leading-relaxed text-[var(--ink-secondary)]">
-            Currently managing Salesforce administration, workflow automation, and
-            production web operations remotely with an international team at{" "}
-            <strong className="font-semibold text-[var(--ink-primary)]">
-              Tanz der Kulturen e.V.
-            </strong>
-            .
+            {fr
+              ? "Au sein de l’équipe internationale de Tanz der Kulturen e.V., j’administre Salesforce, j’automatise les processus et je gère le site web en production à distance."
+              : "I manage Salesforce administration, workflow automation and web operations remotely with the international team at Tanz der Kulturen e.V."}
           </p>
 
           {/* Clickable Email & Phone Text + Link Buttons */}
@@ -74,7 +76,7 @@ export function HomeSection({
                 {emailLink && emailValue && (
                   <p>
                     <span className="font-mono uppercase text-[var(--ink-secondary)]">
-                      Email:{" "}
+                      {fr ? "E-mail :" : "Email:"}{" "}
                     </span>
                     <a
                       href={emailLink.url}
@@ -87,7 +89,7 @@ export function HomeSection({
                 {phoneLink && phoneValue && (
                   <p>
                     <span className="font-mono uppercase text-[var(--ink-secondary)]">
-                      Phone:{" "}
+                      {fr ? "Téléphone :" : "Phone:"}{" "}
                     </span>
                     <a
                       href={phoneLink.url}
@@ -141,10 +143,10 @@ export function HomeSection({
       <div id="projects" className="mt-12">
         <div className="flex items-baseline justify-between gap-4">
           <h2 className="text-xl font-extrabold tracking-tight text-[var(--ink-primary)]">
-            Featured Projects
+            {fr ? "Projets à la une" : "Featured Projects"}
           </h2>
           <span className="font-mono text-xs text-[var(--ink-secondary)]">
-            Top 3 · Preview & Impact
+            {fr ? "Top 3 · Aperçu et résultats" : "Top 3 · Preview & Impact"}
           </span>
         </div>
 
@@ -155,27 +157,12 @@ export function HomeSection({
               className="flex flex-col justify-between rounded-xl border border-[var(--border-stone)] bg-[var(--bg-card)] p-4"
             >
               <div>
-                {project.demoVideoUrl ? (
-                  <div className="mb-3.5 aspect-video w-full overflow-hidden rounded-lg border border-[var(--border-stone)] bg-[var(--bg-subtle)]">
-                    <iframe
-                      src={project.demoVideoUrl}
-                      title={`${project.title} demo video`}
-                      className="h-full w-full"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                    />
-                  </div>
-                ) : (
-                  <div className="relative mb-3.5 aspect-video w-full overflow-hidden rounded-lg border border-[var(--border-stone)] bg-[var(--bg-subtle)]">
-                    <Image
-                      src={project.imageUrl || "/images/project-placeholder.svg"}
-                      alt={`${project.title} preview`}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover"
-                    />
-                  </div>
-                )}
+                <ProjectMedia
+                  lang={lang}
+                  title={project.title}
+                  imageUrl={project.imageUrl}
+                  videoUrl={project.demoVideoUrl}
+                />
 
                 <h3 className="text-base font-bold text-[var(--ink-primary)]">
                   {project.title}
@@ -186,15 +173,15 @@ export function HomeSection({
 
                 <div className="mt-3 space-y-1.5 text-xs leading-relaxed text-[var(--ink-secondary)]">
                   <p>
-                    <strong className="text-[var(--ink-primary)]">Need:</strong>{" "}
+                    <strong className="text-[var(--ink-primary)]">{fr ? "Besoin :" : "Need:"}</strong>{" "}
                     {project.problem}
                   </p>
                   <p>
-                    <strong className="text-[var(--ink-primary)]">Build:</strong>{" "}
+                    <strong className="text-[var(--ink-primary)]">{fr ? "Solution :" : "Build:"}</strong>{" "}
                     {project.solution}
                   </p>
                   <p>
-                    <strong className="text-[var(--ink-primary)]">Outcome:</strong>{" "}
+                    <strong className="text-[var(--ink-primary)]">{fr ? "Résultat :" : "Outcome:"}</strong>{" "}
                     {project.impact}
                   </p>
                 </div>
@@ -218,7 +205,7 @@ export function HomeSection({
                     rel="noopener noreferrer"
                     className="mt-2.5 inline-block text-xs font-semibold text-[var(--accent-burgundy)] hover:underline"
                   >
-                    Repository →
+                    {fr ? "Dépôt Git →" : "Repository →"}
                   </a>
                 )}
               </div>
@@ -231,7 +218,7 @@ export function HomeSection({
       {otherProjects.length > 0 && (
         <div className="mt-8 rounded-xl border border-[var(--border-stone)] bg-[var(--bg-card)] p-5">
           <h3 className="text-sm font-bold tracking-wide text-[var(--ink-primary)] uppercase">
-            Other Projects
+            {fr ? "Autres projets" : "Other Projects"}
           </h3>
           <div className="mt-3 divide-y divide-[var(--border-stone)]">
             {otherProjects.map((proj) => (
@@ -269,7 +256,7 @@ export function HomeSection({
         className="mt-12 rounded-xl border border-[var(--border-stone)] bg-[var(--bg-card)] p-5"
       >
         <h2 className="text-xs font-bold tracking-wider text-[var(--accent-burgundy)] uppercase">
-          Education
+          {fr ? "Formation" : "Education"}
         </h2>
         <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-3">
           {profile.education.map((edu) => (

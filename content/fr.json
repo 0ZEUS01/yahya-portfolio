@@ -1,0 +1,164 @@
+{
+  "profile": {
+    "headline": "Développeur Salesforce et ingénieur logiciel full stack",
+    "location": "Kénitra, Maroc",
+    "availability": "Disponible pour un poste d’ingénieur full stack, de développeur ou d’administrateur Salesforce",
+    "highlights": [
+      "Ingénieur d’État (bac+5) en informatique et réseaux, titulaire de deux certifications Salesforce (Platform Developer I et Agentforce Specialist).",
+      "Je développe des applications web fiables, optimise les performances du back-end et sécurise les systèmes en production.",
+      "Sur Salesforce, je développe en Apex et LWC, j’automatise les processus et j’administre Sales Cloud et Service Cloud."
+    ],
+    "education": [
+      {
+        "degree": "Master spécialisé en intelligence artificielle et technologies industrielles",
+        "institution": "ENSA Kénitra (École nationale des sciences appliquées de Kénitra)",
+        "period": "Sept. 2026 – juin 2028",
+        "notes": "Cours le samedi et le dimanche uniquement. Disponible à temps plein en semaine."
+      },
+      {
+        "degree": "Diplôme d’ingénieur d’État en informatique et réseaux (bac+5, option MIAGE)",
+        "institution": "EMSI Rabat (École marocaine des sciences de l’ingénieur)",
+        "period": "Oct. 2022 – juil. 2025",
+        "notes": "Développement web full stack, architecture logicielle, bases de données d’entreprise et projets en équipe."
+      },
+      {
+        "degree": "Diplôme de technicien spécialisé en développement informatique",
+        "institution": "ISTA Errachidia (Institut spécialisé de technologie appliquée)",
+        "period": "Sept. 2019 – juin 2022"
+      }
+    ]
+  },
+  "projects": {
+    "arkx-insurance": {
+      "title": "ARKx Insurance",
+      "tagline": "Gestion des contrats d’assurance et assistance aux assurés 24 h/24 avec Agentforce",
+      "problem": "La souscription exigeait de nombreuses saisies manuelles et le traitement des sinistres était lent.",
+      "solution": "J’ai développé des déclencheurs Apex, des interfaces LWC, des flux Salesforce et un assistant Agentforce sur Sales, Service, Experience et Data Cloud.",
+      "impact": "La plateforme convertit les prospects, oriente les déclarations et guide les assurés en libre-service à toute heure."
+    },
+    "cid-doc-platform": {
+      "title": "Plateforme de gestion documentaire",
+      "tagline": "Espace documentaire interne de CID avec droits d’accès par rôle",
+      "problem": "Les fichiers techniques étaient dispersés et difficiles à consulter dans le navigateur. Les droits d’accès manquaient de précision.",
+      "solution": "J’ai créé une arborescence de dossiers, des permissions par rôle et un aperçu intégré avec Angular, Spring Boot et PostgreSQL.",
+      "impact": "Les équipes gèrent et consultent leurs fichiers en toute sécurité sur le serveur interne de CID."
+    },
+    "fleet-management-system": {
+      "title": "Gestion de flotte automobile",
+      "tagline": "Application Android embarquée et portail d’administration Angular pour HB Tech Services",
+      "problem": "Suivre les véhicules sur le terrain et planifier leur entretien.",
+      "solution": "J’ai relié une application Android en Java et un portail Angular à un serveur Spring Boot avec SQL Server.",
+      "impact": "Les équipes suivent la flotte en direct, consultent les rapports des conducteurs et automatisent le calendrier d’entretien."
+    },
+    "retail-pos-desktop": {
+      "title": "Logiciel de caisse pour Windows",
+      "tagline": "Solution de vente et de suivi des stocks en temps réel commercialisée auprès de commerces de proximité"
+    },
+    "kozinti-recipe-app": {
+      "title": "Kozinti",
+      "tagline": "Application Android de partage de recettes développée en Java avec Firebase"
+    },
+    "project-progress-tracker": {
+      "title": "Suivi de projets",
+      "tagline": "Suivi en temps réel des jalons et des budgets en remplacement des fichiers Excel de CID"
+    },
+    "conference-management-system": {
+      "title": "Gestion de conférences scientifiques",
+      "tagline": "Plateforme de gestion des soumissions et d’évaluation par les pairs"
+    },
+    "ai-job-recommendation-system": {
+      "title": "Recommandation d’offres d’emploi",
+      "tagline": "Sélection d’offres par compétences avec Scikit-learn et Flask à l’EMSI"
+    },
+    "personalized-healthcare-tracker": {
+      "title": "Suivi personnalisé de la santé",
+      "tagline": "Application Android de suivi sportif et nutritionnel avec IA et Firebase"
+    },
+    "sga-operational-dashboard": {
+      "title": "Tableau de bord opérationnel",
+      "tagline": "Indicateurs par rôle pour la direction du secrétariat général de CID"
+    },
+    "university-management-platform": {
+      "title": "Gestion universitaire",
+      "tagline": "Orientation des étudiants et suivi des heures d’enseignement à la FST d’Errachidia"
+    },
+    "realtime-chat-application": {
+      "title": "Messagerie instantanée",
+      "tagline": "Application multiplateforme développée avec Flutter et Firebase"
+    },
+    "academic-management-platform": {
+      "title": "Gestion scolaire",
+      "tagline": "Projet freelance de gestion des frais de scolarité, de la paie et des classes avec accès par rôle"
+    }
+  },
+  "experiences": {
+    "tanz-der-kulturen": {
+      "role": "Ingénieur logiciel",
+      "location": "À distance",
+      "period": "Juin 2026 – aujourd’hui",
+      "summary": "J’administre Salesforce et le site WordPress de l’association au sein d’une équipe internationale.",
+      "achievements": [
+        "Je gère les utilisateurs, automatise les processus et veille à la qualité des données Salesforce.",
+        "Je sécurise et optimise le site en production et résous les incidents techniques liés au site et à la base de données.",
+        "Je facilite les échanges entre les équipes techniques et les autres métiers dans plusieurs langues."
+      ],
+      "stack": ["Administration Salesforce", "Flows", "Gestion des données", "WordPress", "PHP", "MySQL", "Git", "GitHub"]
+    },
+    "devtospace": {
+      "role": "Développeur Salesforce",
+      "location": "À distance",
+      "period": "Janv. 2026 – mai 2026",
+      "summary": "J’ai adapté le CRM aux besoins métier et amélioré la fiabilité de ses données.",
+      "achievements": [
+        "J’ai créé des intégrations par API REST et amélioré la synchronisation des données côté serveur.",
+        "J’ai participé à l’administration de Salesforce et personnalisé les processus et fonctionnalités."
+      ],
+      "stack": ["Développement et administration Salesforce", "Apex", "API REST", "Intégration CRM", "Synchronisation des données"]
+    },
+    "arkx-talent-solutions": {
+      "role": "Développeur Salesforce",
+      "location": "Rabat, Maroc",
+      "period": "Sept. 2025 – déc. 2025",
+      "summary": "J’ai conçu et livré une solution de gestion des assurances sur Salesforce.",
+      "achievements": [
+        "J’ai couvert le parcours client de la souscription au suivi et à la validation des sinistres.",
+        "J’ai développé la logique métier en Apex et les interfaces en LWC, puis automatisé les processus dans Sales Cloud et Service Cloud."
+      ],
+      "stack": ["Salesforce (Sales Cloud, Service Cloud)", "Apex", "LWC", "Administration", "Automatisation des processus"]
+    },
+    "cid-recent": {
+      "role": "Ingénieur logiciel",
+      "location": "Sala Al Jadida, Maroc",
+      "period": "Mars 2025 – juil. 2025",
+      "summary": "J’ai développé une plateforme sécurisée de gestion documentaire et des tableaux de bord interactifs.",
+      "achievements": [
+        "Plus de 200 utilisateurs ont pu gérer et partager leurs fichiers en temps réel.",
+        "J’ai conçu des tableaux de bord pour suivre l’activité quotidienne des équipes.",
+        "J’ai optimisé les requêtes SQL pour réduire les temps de réponse."
+      ]
+    },
+    "cid-earlier": {
+      "role": "Ingénieur logiciel",
+      "location": "Sala Al Jadida, Maroc",
+      "period": "Juil. 2024 – sept. 2024",
+      "summary": "J’ai développé une application web full stack de suivi de projets avec gestion de versions sous Git.",
+      "achievements": [
+        "J’ai centralisé le suivi de l’avancement des projets.",
+        "J’ai limité l’accès aux données sensibles selon le rôle de chaque utilisateur.",
+        "J’ai travaillé avec les équipes métier pour concevoir une interface simple à utiliser."
+      ],
+      "stack": ["Java", "Spring Boot", "Angular", "PostgreSQL", "Contrôle d’accès par rôle (RBAC)", "Git", "Jira"]
+    },
+    "hb-tech-services": {
+      "role": "Ingénieur logiciel",
+      "location": "Rabat, Maroc",
+      "period": "Juin 2023 – sept. 2023",
+      "summary": "J’ai développé une solution de gestion de flotte et de planification des opérations d’entretien.",
+      "achievements": [
+        "J’ai créé un portail web et une application Android pour centraliser la gestion des véhicules.",
+        "J’ai automatisé le suivi et la planification des révisions.",
+        "J’ai synchronisé les données entre le serveur, le portail et l’application mobile."
+      ]
+    }
+  }
+}
