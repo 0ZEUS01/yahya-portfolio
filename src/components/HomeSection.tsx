@@ -35,12 +35,6 @@ export function HomeSection({
         (fr ? "synchronisation des données" : "data synchronization"),
     ],
     ["DevOps", "Docker, Linux, Git, GitHub Actions"],
-    [
-      fr ? "IA locale" : "Local AI",
-      fr
-        ? "Ollama, appels d’outils, évaluation de modèles"
-        : "Ollama, tool calling, model evaluation",
-    ],
   ];
   return (
     <div className="mx-auto max-w-5xl px-5 py-10 sm:px-6 sm:py-16">

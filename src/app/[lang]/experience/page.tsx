@@ -21,7 +21,6 @@ export default async function Experience({ params }: LocaleProps) {
   return (
     <main id="main">
       <ExperienceSection
-        shopify={data.otherProjects.find((p) => p.id === "shopify-storefront")}
         lang={lang}
         experiences={data.experiences}
         endorsements={data.endorsements}

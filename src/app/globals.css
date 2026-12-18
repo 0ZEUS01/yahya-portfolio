@@ -64,13 +64,6 @@ header a:hover {
 .muted {
   color: var(--ink-secondary);
 }
-.monogram {
-  background: #6e1d2b;
-  color: white;
-  padding: 0.45rem;
-  border-radius: 0.55rem;
-  font: 700 0.9rem var(--font-mono);
-}
 .btn {
   display: inline-flex;
   align-items: center;

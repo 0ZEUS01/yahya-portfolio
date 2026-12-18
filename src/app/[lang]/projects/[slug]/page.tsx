@@ -44,16 +44,14 @@ export default async function CaseStudy({ params }: Props) {
         ? "Un assuré peut posséder plusieurs biens. La déclaration est liée au contrat, qui identifie le compte client. L’agent peut ainsi retrouver le bon dossier sans ressaisir les coordonnées du client."
         : "One customer can insure several properties. The claim references a contract, which identifies the account, so agents can find the right record without re-entering customer details.",
     },
-    "local-ai-lab": {
-      steps: fr
-        ? ["Conversation", "Modèle Ollama", "Relecture", "Tests Docker"]
-        : ["Chat", "Ollama model", "Review", "Docker tests"],
+    "fleet-management-system": {
+      steps: ["Android / Angular", "Spring Boot", "SQL Server"],
       role: fr
-        ? "J’ai développé le parcours qui permet de choisir un modèle, de reprendre une conversation et d’examiner les changements proposés avant de lancer les tests."
-        : "I built the workflow for selecting a model, resuming a conversation and reviewing proposed changes before running tests.",
+        ? "J’ai développé l’application Android embarquée et le portail Angular de HB Tech Services. Les conducteurs pouvaient transmettre leurs rapports et les responsables suivre la flotte."
+        : "I built the in-vehicle Android app and the Angular portal for HB Tech Services. Drivers could submit reports and managers could monitor the fleet.",
       challenge: fr
-        ? "Certains modèles renvoyaient une description JSON au lieu d’un appel d’outil. J’ai testé séparément la recherche en contexte long et les appels d’outils. Le résultat ci-dessous correspond à une seule mesure de recherche."
-        : "Some models returned JSON descriptions instead of issuing tool calls. I tested tool use separately from long-context retrieval. The result below is one retrieval run, not a general accuracy score.",
+        ? "Les conducteurs et les responsables devaient consulter les mêmes données sur chaque véhicule. J’ai relié les deux interfaces au même serveur et automatisé le suivi des entretiens."
+        : "Drivers and managers needed a consistent view of each vehicle. I connected both interfaces to a shared backend and automated maintenance scheduling.",
     },
     "cid-doc-platform": {
       steps: ["Angular", "Spring Boot", "PostgreSQL"],

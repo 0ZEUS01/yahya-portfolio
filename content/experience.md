@@ -59,6 +59,17 @@ items:
       - "Worked closely with the team to turn business needs into a clean, easy-to-use tool."
     stack: ["Java", "Spring Boot", "Angular", "PostgreSQL", "Role-Based Access Control (RBAC)", "Git", "Jira"]
 
+  - id: "shopify-freelance"
+    role: "Shopify Developer"
+    company: "Freelance"
+    location: "Remote · Part-time"
+    period: "Jan. 2024 – June 2024"
+    summary: "Customized a retail storefront on Shopify."
+    achievements:
+      - "Built reusable Liquid sections and responsive product pages for a retail storefront."
+      - "Configured the product catalog, collections, inventory and third-party apps."
+    stack: ["Shopify", "Liquid", "Shopify CLI", "HTML", "CSS", "JavaScript"]
+
   - id: "hb-tech-services"
     role: "Software Engineer"
     company: "HB Tech Services"

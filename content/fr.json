@@ -36,14 +36,6 @@
       "solution": "J’ai développé des déclencheurs Apex, des interfaces LWC, des flux Salesforce et un assistant Agentforce sur Sales, Service, Experience et Data Cloud.",
       "impact": "La plateforme convertit les prospects, oriente les déclarations et guide les assurés en libre-service à toute heure."
     },
-    "local-ai-lab": {
-      "title": "Local AI Lab",
-      "tagline": "Un espace local pour comparer des modèles et tester du code sur un ordinateur portable",
-      "problem": "Un assistant local peut-il analyser un grand volume de code et vérifier ses propositions avec 8 Go de mémoire vidéo ?",
-      "solution": "J’ai relié une interface de discussion à Ollama et ajouté le choix du modèle, l’historique et une étape de validation avant de lancer des tests Python ou Node.js dans Docker.",
-      "impact": "Lors d’un essai sur une RTX 4070 pour ordinateur portable, Qwen3.5 4B a retrouvé trois repères sur trois parmi environ 104 000 jetons d’entrée en 89 secondes.",
-      "imageUrl": "/images/lab-fr.svg"
-    },
     "cid-doc-platform": {
       "title": "Plateforme de gestion documentaire",
       "tagline": "Espace documentaire interne de CID avec droits d’accès par rôle",
@@ -190,6 +182,17 @@
         "J’ai créé un portail web et une application Android pour centraliser la gestion des véhicules.",
         "J’ai automatisé le suivi et la planification des révisions.",
         "J’ai synchronisé les données entre le serveur, le portail et l’application mobile."
+      ]
+    },
+    "shopify-freelance": {
+      "role": "Développeur Shopify",
+      "company": "Freelance",
+      "location": "À distance · Temps partiel",
+      "period": "Janv. 2024 – juin 2024",
+      "summary": "Personnalisation d’une boutique Shopify.",
+      "achievements": [
+        "J’ai développé des sections Liquid réutilisables et des pages produit adaptées aux écrans mobiles.",
+        "J’ai configuré le catalogue, les collections, les stocks et les applications tierces."
       ]
     }
   }

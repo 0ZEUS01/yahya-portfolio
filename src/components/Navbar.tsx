@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
@@ -51,9 +52,14 @@ export function Navbar({
           href={home}
           className="flex items-center gap-2 text-sm font-extrabold"
         >
-          <span aria-hidden="true" className="monogram">
-            YZ
-          </span>
+          <Image
+            src="/images/avatar.png"
+            width={36}
+            height={36}
+            alt=""
+            unoptimized
+            className="size-9 rounded-full object-cover ring-1 ring-[var(--border-stone)]"
+          />
           {name}
         </Link>
         <nav

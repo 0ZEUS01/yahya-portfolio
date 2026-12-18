@@ -17,6 +17,12 @@ const jetbrainsMono = JetBrains_Mono({
   variable: "--font-mono",
 });
 
+export const metadata = {
+  icons: {
+    icon: { url: "/images/avatar.png", type: "image/png", sizes: "96x96" },
+  },
+};
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
