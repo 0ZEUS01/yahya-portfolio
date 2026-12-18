@@ -7,6 +7,7 @@ items:
     featured: true
     demoVideoUrl:
       en: "/videos/en/arkx.mp4"
+      fr: "/videos/fr/arkx.mp4"
     repoUrl: ""
     problem: "Agents need to identify the right policy and pass the claim details to a field expert for inspection."
     solution: "Our team linked each claim to its policy and brought inspection notes and attachments together in a single report."

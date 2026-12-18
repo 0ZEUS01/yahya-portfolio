@@ -1,0 +1,116 @@
+WEBVTT
+
+00:00.000 --> 00:01.725
+Imaginez rentrer chez vous
+
+00:01.750 --> 00:04.765
+et découvrir votre cuisine
+complètement inondée.
+
+00:04.790 --> 00:06.345
+Vous appelez votre assurance.
+
+00:06.370 --> 00:07.735
+Mais vous êtes-vous déjà demandé
+
+00:07.760 --> 00:09.615
+ce qui se passe après cet appel ?
+
+00:09.640 --> 00:11.285
+Il faut vérifier votre contrat,
+
+00:11.310 --> 00:12.395
+enregistrer le sinistre,
+
+00:12.420 --> 00:13.535
+désigner un expert,
+
+00:13.560 --> 00:14.955
+recueillir les justificatifs
+
+00:14.980 --> 00:16.135
+et valider le rapport.
+
+00:16.160 --> 00:18.915
+Et lorsque toutes ces étapes sont
+réalisées manuellement,
+
+00:18.940 --> 00:20.475
+les choses peuvent se compliquer
+
+00:20.500 --> 00:22.335
+très rapidement.
+
+00:22.360 --> 00:24.755
+C’est justement pour répondre à
+cette problématique
+
+00:24.780 --> 00:27.055
+que notre équipe a développé ARKx
+Insurance.
+
+00:27.080 --> 00:30.015
+Une application Salesforce qui
+centralise
+
+00:30.040 --> 00:32.355
+et automatise la gestion des
+sinistres.
+
+00:32.380 --> 00:33.885
+Voyons comment ça fonctionne.
+
+00:33.910 --> 00:36.495
+Un agent enregistre la déclaration
+de sinistre.
+
+00:36.520 --> 00:38.235
+Le système vérifie le contrat,
+
+00:38.260 --> 00:39.655
+applique les règles métier
+
+00:39.680 --> 00:41.815
+et désigne automatiquement un
+expert.
+
+00:41.840 --> 00:43.365
+L’expert évalue les dégâts,
+
+00:43.390 --> 00:44.815
+ajoute les justificatifs
+
+00:44.840 --> 00:46.815
+et soumet son rapport pour
+validation.
+
+00:46.840 --> 00:48.515
+Et c’est là que j’interviens.
+
+00:48.540 --> 00:50.955
+Grâce aux Lightning Web Components
+de Salesforce,
+
+00:50.980 --> 00:52.255
+j’ai développé une interface
+
+00:52.280 --> 00:54.815
+permettant aux experts de saisir
+leurs observations,
+
+00:54.840 --> 00:56.865
+de joindre des photos et des
+documents,
+
+00:56.890 --> 01:00.075
+puis de transmettre leur rapport
+directement depuis Salesforce.
+
+01:00.100 --> 01:01.345
+Du premier appel
+
+01:01.370 --> 01:03.045
+jusqu’à la validation finale.
+
+01:03.070 --> 01:05.195
+Un seul et même processus.
