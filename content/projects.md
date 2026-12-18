@@ -91,10 +91,10 @@ items:
     tagline: "Real-time milestone & budget tracker replacing Excel at CID"
     featured: false
     problem: "Outdated spreadsheets caused delayed updates, missed budget shifts, and version conflicts."
-    solution: "Built a React, Spring Boot, and PostgreSQL web app with role access and instant alerts."
+    solution: "Built an Angular, Spring Boot, and PostgreSQL web app with role access and instant alerts."
     impact: "Gives managers a single source of truth with real-time milestone and budget notifications."
     stack:
-      - "React"
+      - "Angular"
       - "Spring Boot"
       - "PostgreSQL"
 
