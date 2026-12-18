@@ -13,8 +13,11 @@ const jetbrainsMono = JetBrains_Mono({
   variable: "--font-mono",
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "http://localhost:3000";
+// Social crawlers need a public URL even when a build uses local defaults.
+const configuredUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+const siteUrl = configuredUrl?.startsWith("https://")
+  ? configuredUrl
+  : "https://yahya-portfolio-mu.vercel.app";
 
 export const dynamicParams = false;
 
@@ -30,7 +33,13 @@ export async function generateMetadata({ params }: LocaleProps): Promise<Metadat
   const description = lang === "fr"
     ? "Découvrez mes projets Salesforce et web, ma formation et mon expérience professionnelle."
     : "Explore my Salesforce and web projects, education and work experience.";
-  const images = ["/images/photo.png"];
+  const image = {
+    url: new URL(`/images/yahya-zini-${lang}.jpg`, siteUrl).href,
+    width: 1200,
+    height: 630,
+    type: "image/jpeg",
+    alt: title,
+  };
   return {
     metadataBase: new URL(siteUrl),
     title,
@@ -41,9 +50,9 @@ export async function generateMetadata({ params }: LocaleProps): Promise<Metadat
       locale: lang === "fr" ? "fr_FR" : "en_US",
       title,
       description,
-      images,
+      images: [image],
     },
-    twitter: { card: "summary_large_image", title, description, images },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
   };
 }
 
