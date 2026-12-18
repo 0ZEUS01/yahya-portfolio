@@ -63,10 +63,21 @@ export function ProjectMedia({ title, lang, imageUrl, videoUrl }: ProjectMediaPr
         <button
           type="button"
           aria-label={fr ? "Fermer" : "Close"}
-          className="absolute -top-4 -right-4 z-10 grid size-10 cursor-pointer place-items-center rounded-full border border-white/40 bg-black text-2xl text-white hover:bg-[var(--accent-burgundy)]"
+          className="absolute -top-4 -right-4 z-10 grid size-10 cursor-pointer place-items-center rounded-full border border-white/40 bg-black p-0 text-white hover:bg-[var(--accent-burgundy)]"
           onClick={() => dialog.current?.close()}
         >
-          ×
+          <svg
+            aria-hidden="true"
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+          >
+            <path d="M4 4l12 12M16 4 4 16" />
+          </svg>
         </button>
         {open && (
           !videoUrl ? (
