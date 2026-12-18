@@ -104,3 +104,11 @@ Edit the Markdown files in `content/`—no database or CMS admin required:
 1. **`content/projects.md`:** Set `demoVideoUrl` (HTTPS embed URL or a local or HTTPS MP4, WebM or OGV file) or `imageUrl` (e.g., `/images/...`) on top featured projects, and manage `featured: true` / `featured: false` items.
 2. **`content/endorsements.md`:** Add entries under `items:` (`id`, `author`, `role`, `company`, `relationship`, `photoUrl`, `quote`, `date`) to display the Endorsements section on `/experience`.
 3. **`content/profile.md` & `content/experience.md`:** Update bio highlights, education, contact links, and role history.
+## Portfolio updates on dev
+
+- Add public PDFs as `public/cv/Yahya-Zini-en.pdf` and `public/cv/Yahya-Zini-fr.pdf`. The matching navigation download, homepage download and PDF preview appear on the next build. Use only versions intended for public access.
+- The first three featured projects generate localized case studies at `/{lang}/projects/{id}`. Edit titles and descriptions in `content/projects.md` and `content/fr.json`. Project-specific contributions and workflow steps are in `src/app/[lang]/projects/[slug]/page.tsx`.
+- Set `imageUrl` to the cover, `demoVideoUrl` to a video or embed and `gallery` to an optional YAML list of additional local or Cloudinary images. The viewer enables arrow controls for multiple items. Set `repoUrl` only for public repositories.
+- The contact section uses the profile phone number for WhatsApp. Recommendations appear under experience when entries exist.
+- Set `NEXT_PUBLIC_SITE_URL` to the canonical HTTPS origin for a custom domain. The social previews, canonical links, robots and sitemap use this origin.
+- Analytics are off by default. To use Vercel Web Analytics, enable it for the Vercel project and set `NEXT_PUBLIC_ENABLE_ANALYTICS=true` before rebuilding.

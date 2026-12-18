@@ -18,6 +18,16 @@ items:
       - "SOQL"
       - "Agentforce"
 
+  - id: "local-ai-lab"
+    title: "Local AI Lab"
+    featured: true
+    imageUrl: "/images/lab.svg"
+    tagline: "A local AI workspace for comparing models and testing code on a laptop"
+    problem: "Can a local assistant work with a large codebase and verify its suggestions on an 8 GB GPU?"
+    solution: "I connected a chat interface to Ollama, added model selection and saved conversations, and built a review step before running Python or Node.js checks in Docker."
+    impact: "In one long-context test, Qwen3.5 4B retrieved all three markers from roughly 104,000 input tokens in 89 seconds on an RTX 4070 Laptop GPU."
+    stack: ["Python", "Next.js", "Ollama", "Docker", "Node.js"]
+
   - id: "cid-doc-platform"
     title: "Document Management Platform"
     tagline: "Role-based corporate file hub deployed on-premise at CID"
@@ -38,7 +48,7 @@ items:
   - id: "fleet-management-system"
     title: "Fleet Management System"
     tagline: "Native Android in-car app + Angular admin portal for HB Tech Services"
-    featured: true
+    featured: false
     imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777910442/41e24ef2-75d7-4535-b538-5d623d035d66.png"
     problem: "Tracking vehicles and scheduling maintenance across field operations."
     solution: "Paired an Android Studio / Java vehicle app with an Angular portal and Spring Boot + SQL Server backend."

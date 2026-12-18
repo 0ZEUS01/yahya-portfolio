@@ -5,6 +5,7 @@ export interface Project {
   featured: boolean;
   demoVideoUrl?: string;
   imageUrl?: string;
+  gallery?: string[];
   repoUrl?: string;
   liveUrl?: string;
   problem: string;

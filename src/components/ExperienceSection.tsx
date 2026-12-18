@@ -21,9 +21,6 @@ export function ExperienceSection({
         <h1 className="text-2xl font-extrabold tracking-tight text-[var(--ink-primary)] sm:text-3xl">
           {fr ? "Expérience" : "Experience"}
         </h1>
-        <span className="font-mono text-xs text-[var(--ink-secondary)]">
-          {fr ? "Postes, résultats et technologies" : "Roles, Impact & Stack"}
-        </span>
       </div>
 
       <div className="mt-6 space-y-4">
@@ -44,11 +41,13 @@ export function ExperienceSection({
               </p>
             </div>
 
-            <p className="mt-2.5 text-sm leading-relaxed text-[var(--ink-secondary)]">
-              {exp.summary}
-            </p>
+            {!exp.achievements.length && (
+              <p className="mt-2.5 text-sm leading-relaxed text-[var(--ink-secondary)]">
+                {exp.summary}
+              </p>
+            )}
 
-            <ul className="mt-3 space-y-1 text-xs leading-relaxed text-[var(--ink-primary)]">
+            <ul className="mt-3 space-y-1 text-sm leading-relaxed text-[var(--ink-primary)]">
               {exp.achievements.map((bullet) => (
                 <li key={bullet} className="flex items-start gap-2">
                   <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-burgundy)]" />
@@ -79,7 +78,9 @@ export function ExperienceSection({
               {fr ? "Recommandations" : "Endorsements"}
             </h2>
             <span className="font-mono text-xs text-[var(--ink-secondary)]">
-              {fr ? "Avis de collègues et de responsables" : "Feedback from Colleagues & Managers"}
+              {fr
+                ? "Avis de collègues et de responsables"
+                : "Feedback from Colleagues & Managers"}
             </span>
           </div>
 

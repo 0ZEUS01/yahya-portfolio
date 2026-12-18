@@ -1,22 +1,30 @@
 import { getLocale, type LocaleProps } from "@/locale";
-import { Navbar } from "@/components/Navbar";
 import { ExperienceSection } from "@/components/ExperienceSection";
 import { getPortfolioData } from "@/services";
-
-export default async function ExperiencePage({ params }: LocaleProps) {
+import { metadataFor } from "@/services/seo";
+export async function generateMetadata({ params }: LocaleProps) {
+  const lang = await getLocale(params);
+  return metadataFor(
+    lang,
+    "/experience",
+    lang === "fr"
+      ? "Expérience professionnelle — Yahya Zini"
+      : "Work experience — Yahya Zini",
+    lang === "fr"
+      ? "Mon parcours en développement logiciel et administration Salesforce."
+      : "My work in software engineering and Salesforce administration.",
+  );
+}
+export default async function Experience({ params }: LocaleProps) {
   const lang = await getLocale(params);
   const data = getPortfolioData(lang);
-
   return (
-    <div className="min-h-screen bg-[var(--bg-page)] text-[var(--ink-primary)]">
-      <Navbar lang={lang} name={data.profile.name} />
-      <main>
-        <ExperienceSection
-          lang={lang}
-          experiences={data.experiences}
-          endorsements={data.endorsements}
-        />
-      </main>
-    </div>
+    <main id="main">
+      <ExperienceSection
+        lang={lang}
+        experiences={data.experiences}
+        endorsements={data.endorsements}
+      />
+    </main>
   );
 }

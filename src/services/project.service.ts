@@ -22,6 +22,13 @@ export function getCategorizedProjects(): CategorizedProjects {
         tagline: String(item.tagline ?? ""),
         featured: Boolean(item.featured),
         demoVideoUrl: sanitizeEmbedUrl(item.demoVideoUrl),
+        gallery: Array.isArray(item.gallery)
+          ? item.gallery
+              .map((url) => sanitizeUrl(url, ""))
+              .filter((url) =>
+                /^\/(?!\/)|^https:\/\/res\.cloudinary\.com\//.test(url),
+              )
+          : [],
         imageUrl: sanitizedImage || undefined,
         repoUrl: item.repoUrl ? sanitizeUrl(item.repoUrl) : undefined,
         liveUrl: item.liveUrl ? sanitizeUrl(item.liveUrl) : undefined,
@@ -30,7 +37,7 @@ export function getCategorizedProjects(): CategorizedProjects {
         impact: String(item.impact ?? ""),
         stack: Array.isArray(item.stack) ? item.stack.map(String) : [],
       };
-    }
+    },
   );
 
   return {
