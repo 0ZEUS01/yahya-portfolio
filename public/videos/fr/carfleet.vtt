@@ -1,0 +1,102 @@
+WEBVTT
+
+00:00.000 --> 00:03.895
+Imaginez être responsable d’une flotte
+de cinquante véhicules.
+
+00:03.920 --> 00:05.405
+Où se trouvent-ils en ce moment ?
+
+00:05.430 --> 00:07.025
+Lesquels nécessitent un entretien ?
+
+00:07.050 --> 00:08.985
+Et que se passe-t-il lorsqu’un
+conducteur
+
+00:09.010 --> 00:11.045
+rencontre un problème sur la route ?
+
+00:11.070 --> 00:13.035
+Gérer toute une flotte à l’aide de
+fichiers Excel,
+
+00:13.060 --> 00:16.205
+d’appels téléphoniques et de rapports
+manuels
+
+00:16.230 --> 00:18.705
+peut rapidement devenir un véritable
+casse-tête.
+
+00:18.730 --> 00:20.045
+Des révisions oubliées,
+
+00:20.070 --> 00:21.525
+des informations tardives
+
+00:21.550 --> 00:23.515
+et un manque de visibilité.
+
+00:23.540 --> 00:26.395
+C’est pourquoi, pendant mon stage chez
+HB Tech Services,
+
+00:26.420 --> 00:28.885
+j’ai développé une solution de gestion
+de flotte
+
+00:28.910 --> 00:32.415
+qui connecte les conducteurs et les
+gestionnaires en temps réel.
+
+00:32.440 --> 00:34.115
+Voyons comment ça fonctionne.
+
+00:34.140 --> 00:36.825
+Chaque véhicule embarque une
+application Android
+
+00:36.850 --> 00:38.705
+qui permet de suivre sa position
+
+00:38.730 --> 00:41.165
+et aux conducteurs de signaler des
+incidents.
+
+00:41.190 --> 00:43.965
+De leur côté, les gestionnaires
+peuvent suivre les véhicules
+
+00:43.990 --> 00:45.565
+sur une carte interactive,
+
+00:45.590 --> 00:47.145
+consulter l’historique des trajets
+
+00:47.170 --> 00:51.025
+et planifier les entretiens depuis une
+plateforme web centralisée.
+
+00:51.050 --> 00:53.455
+J’ai développé l’application Android
+en Java,
+
+00:53.480 --> 00:55.635
+créé l’interface web avec Angular
+
+00:55.660 --> 00:57.735
+et relié les deux grâce à Spring Boot
+
+00:57.760 --> 00:59.805
+et à une base de données SQL Server.
+
+00:59.830 --> 01:01.275
+Cinquante véhicules.
+
+01:01.300 --> 01:02.525
+Une seule plateforme.
+
+01:02.550 --> 01:05.395
+Et une vision beaucoup plus claire de
+la route à venir.

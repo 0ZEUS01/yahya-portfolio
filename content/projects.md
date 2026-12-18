@@ -49,6 +49,7 @@ items:
     featured: true
     demoVideoUrl:
       en: "/videos/en/carfleet.mp4"
+      fr: "/videos/fr/carfleet.mp4"
     problem: "Tracking vehicles and scheduling maintenance across field operations."
     solution: "Paired an Android Studio / Java vehicle app with an Angular portal and Spring Boot + SQL Server backend."
     impact: "Centralizes live fleet monitoring, driver reporting, and automated maintenance schedules."
