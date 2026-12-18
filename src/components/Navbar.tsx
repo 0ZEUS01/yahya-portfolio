@@ -53,7 +53,7 @@ export function Navbar({
           className="flex items-center gap-2 text-sm font-extrabold"
         >
           <Image
-            src="/images/avatar.png"
+            src="/images/portrait-icon.png"
             width={36}
             height={36}
             alt=""

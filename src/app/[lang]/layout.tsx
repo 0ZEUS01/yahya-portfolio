@@ -19,7 +19,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata = {
   icons: {
-    icon: { url: "/images/avatar.png", type: "image/png", sizes: "96x96" },
+    icon: { url: "/images/portrait-icon.png", type: "image/png", sizes: "96x96" },
   },
 };
 
