@@ -174,3 +174,9 @@ main a.accent:hover {
     background: black;
   }
 }
+
+@media (max-width: 600px) {
+  dialog video:not(:fullscreen)::cue {
+    font-size: max(13px, 2.5vw);
+  }
+}

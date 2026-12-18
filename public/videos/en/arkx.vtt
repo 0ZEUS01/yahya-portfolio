@@ -1,0 +1,107 @@
+WEBVTT
+
+00:00.000 --> 00:01.615
+Imagine coming home
+
+00:01.640 --> 00:04.475
+and finding your entire kitchen
+flooded.
+
+00:04.500 --> 00:06.275
+You call your insurance company.
+
+00:06.300 --> 00:09.255
+But have you ever wondered what
+happens after that call?
+
+00:09.280 --> 00:11.525
+Someone needs to verify your contract,
+
+00:11.550 --> 00:12.825
+register the claim,
+
+00:12.850 --> 00:14.225
+assign an expert,
+
+00:14.250 --> 00:15.375
+collect evidence,
+
+00:15.400 --> 00:16.925
+and approve the report.
+
+00:16.950 --> 00:19.155
+And when all of that happens manually,
+
+00:19.180 --> 00:20.695
+things can get complicated,
+
+00:20.720 --> 00:22.155
+really fast.
+
+00:22.180 --> 00:25.405
+That's exactly why our team built ARKx
+Insurance.
+
+00:25.430 --> 00:27.515
+A Salesforce application that brings
+
+00:27.540 --> 00:29.335
+the entire claims management process
+
+00:29.360 --> 00:31.365
+into one connected platform.
+
+00:31.390 --> 00:32.575
+Here's how it works.
+
+00:32.600 --> 00:34.475
+An agent registers the claim.
+
+00:34.500 --> 00:36.165
+The system checks the contract,
+
+00:36.190 --> 00:37.575
+applies business rules,
+
+00:37.600 --> 00:39.865
+and automatically assigns an expert.
+
+00:39.890 --> 00:41.655
+The expert inspects the damage,
+
+00:41.680 --> 00:42.795
+uploads evidence,
+
+00:42.820 --> 00:44.885
+and submits a report for approval.
+
+00:44.910 --> 00:47.615
+And this is where my contribution
+comes in.
+
+00:47.640 --> 00:49.975
+Using Salesforce Lightning Web
+Components,
+
+00:50.000 --> 00:52.045
+I developed the inspection interface,
+
+00:52.070 --> 00:54.355
+allowing experts to record their
+findings,
+
+00:54.380 --> 00:56.105
+attach photos and documents,
+
+00:56.130 --> 00:59.125
+and submit their reports directly
+through Salesforce.
+
+00:59.150 --> 01:00.575
+From the first phone call
+
+01:00.600 --> 01:02.055
+to the final review.
+
+01:02.080 --> 01:03.975
+One connected workflow.

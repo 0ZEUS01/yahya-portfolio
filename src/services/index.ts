@@ -12,7 +12,7 @@ export { getCategorizedProjects } from "./project.service";
 export { getEndorsements } from "./endorsement.service";
 
 export function getPortfolioData(lang: Locale = "en"): PortfolioData {
-  const { featuredProjects, otherProjects } = getCategorizedProjects();
+  const { featuredProjects, otherProjects } = getCategorizedProjects(lang);
 
   const data = {
     profile: getProfile(),

@@ -1,11 +1,12 @@
 ---
 items:
-  # --- Top 3 Featured Projects (Short Demo Videos) ---
+  # Add fr beside en when the French MP4, matching .vtt and .jpg are ready.
   - id: "arkx-insurance"
     title: "ARKx Insurance"
     tagline: "Salesforce insurance claims from initial filing to report approval"
     featured: true
-    demoVideoUrl: ""
+    demoVideoUrl:
+      en: "/videos/en/arkx.mp4"
     repoUrl: ""
     imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777905386/f95a3086-ac9f-4d3b-800c-817769b5fa7e.png"
     problem: "Agents need to identify the right policy and pass the claim details to a field expert for inspection."
@@ -22,7 +23,8 @@ items:
     title: "Document Management Platform"
     tagline: "Role-based corporate file hub deployed on-premise at CID"
     featured: true
-    demoVideoUrl: ""
+    demoVideoUrl:
+      en: "/videos/en/cid.mp4"
     repoUrl: ""
     imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777905677/5f543a04-44fb-429c-8815-faf561b95de3.png"
     problem: "Scattered technical files without granular access control or fast in-browser viewing."
@@ -45,6 +47,8 @@ items:
     title: "Fleet Management System"
     tagline: "Native Android in-car app + Angular admin portal for HB Tech Services"
     featured: true
+    demoVideoUrl:
+      en: "/videos/en/carfleet.mp4"
     imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777910442/41e24ef2-75d7-4535-b538-5d623d035d66.png"
     problem: "Tracking vehicles and scheduling maintenance across field operations."
     solution: "Paired an Android Studio / Java vehicle app with an Angular portal and Spring Boot + SQL Server backend."

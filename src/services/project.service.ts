@@ -1,3 +1,4 @@
+import type { Locale } from "@/locale";
 import type { CategorizedProjects, Project } from "@/models";
 import { parseMarkdownContent } from "./markdown.service";
 import {
@@ -6,12 +7,19 @@ import {
   sanitizeUrl,
 } from "./validation.service";
 
-export function getCategorizedProjects(): CategorizedProjects {
+export function getCategorizedProjects(
+  lang: Locale = "en",
+): CategorizedProjects {
   const { data } = parseMarkdownContent("projects.md");
   const rawItems = Array.isArray(data.items) ? data.items : [];
 
   const normalized: Project[] = rawItems.map(
     (item: Record<string, unknown>, index: number) => {
+      const videos = item.demoVideoUrl;
+      const video =
+        videos && typeof videos === "object"
+          ? (videos as Partial<Record<Locale, unknown>>)[lang]
+          : videos;
       const sanitizedImage = item.imageUrl
         ? sanitizeUrl(item.imageUrl, "")
         : "";
@@ -21,7 +29,7 @@ export function getCategorizedProjects(): CategorizedProjects {
         title: requireNonEmptyString(item.title, `projects[${index}].title`),
         tagline: String(item.tagline ?? ""),
         featured: Boolean(item.featured),
-        demoVideoUrl: sanitizeEmbedUrl(item.demoVideoUrl),
+        demoVideoUrl: sanitizeEmbedUrl(video),
         gallery: Array.isArray(item.gallery)
           ? item.gallery
               .map((url) => sanitizeUrl(url, ""))

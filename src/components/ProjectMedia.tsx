@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/locale";
 
 interface ProjectMediaProps {
@@ -21,6 +21,13 @@ export function ProjectMedia({
 }: ProjectMediaProps) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
+  const player = useRef<HTMLVideoElement>(null);
+  const [captions, setCaptions] = useState(false);
+  // Localized portfolio videos have a matching poster and WebVTT file.
+  const base =
+    videoUrl?.startsWith(`/videos/${lang}/`) && videoUrl.endsWith(".mp4")
+      ? videoUrl.slice(0, -4)
+      : undefined;
   const image = imageUrl || "/images/project-placeholder.svg";
   const [index, setIndex] = useState(0);
   const [zoom, setZoom] = useState(false);
@@ -28,6 +35,15 @@ export function ProjectMedia({
     ? [videoUrl, ...(imageUrl ? [imageUrl] : []), ...gallery]
     : [image, ...gallery];
   const video = index === 0 ? videoUrl : undefined;
+  useEffect(() => {
+    const tracks = player.current?.textTracks;
+    if (!tracks || !base) return;
+    const sync = () => setCaptions(tracks[0]?.mode === "showing");
+    sync();
+    tracks.addEventListener("change", sync);
+    return () => tracks.removeEventListener("change", sync);
+  }, [open, video, base]);
+
   function move(n: number) {
     setZoom(false);
     setIndex((i) => (i + n + slides.length) % slides.length);
@@ -51,11 +67,11 @@ export function ProjectMedia({
           dialog.current?.showModal();
           setOpen(true);
         }}
-        className="group relative block aspect-video w-full cursor-zoom-in overflow-hidden rounded-lg border border-[var(--border-stone)] bg-[var(--bg-subtle)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent-burgundy)]"
+        className="group relative block aspect-video w-full cursor-pointer overflow-hidden rounded-lg border border-[var(--border-stone)] bg-[var(--bg-subtle)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent-burgundy)]"
       >
-        {(imageUrl || !videoUrl) && (
+        {(base || imageUrl || !videoUrl) && (
           <Image
-            src={image}
+            src={base ? `${base}.jpg` : image}
             alt=""
             fill
             sizes="(max-width: 900px) 100vw, 850px"
@@ -66,7 +82,7 @@ export function ProjectMedia({
           aria-hidden="true"
           className={
             videoUrl
-              ? "absolute inset-0 flex items-center justify-center gap-2 bg-black/60 text-sm font-bold text-white"
+              ? "absolute bottom-2 left-2 flex items-center gap-2 rounded-full bg-black/80 px-3 py-1.5 text-xs font-bold text-white group-hover:bg-[var(--accent-burgundy)]"
               : "absolute right-2 bottom-2 rounded-md bg-black/75 p-2 text-white"
           }
         >
@@ -107,7 +123,11 @@ export function ProjectMedia({
         onClick={(event) => {
           if (event.target === event.currentTarget) event.currentTarget.close();
         }}
-        className="fixed inset-0 m-auto h-[80dvh] w-[80vw] overflow-visible border-0 bg-transparent p-0 backdrop:bg-black/85"
+        className={`fixed inset-0 m-auto overflow-visible border-0 bg-transparent p-0 backdrop:bg-black/85 ${
+          base && index === 0
+            ? "aspect-video w-[min(80vw,142dvh)]"
+            : "h-[80dvh] w-[80vw]"
+        }`}
       >
         <button
           type="button"
@@ -151,6 +171,22 @@ export function ProjectMedia({
                 </button>
               </>
             )}
+            {video && base && (
+              <button
+                type="button"
+                aria-label={fr ? "Sous-titres français" : "English captions"}
+                aria-pressed={captions}
+                className="cursor-pointer rounded-md border border-white/50 bg-black/75 px-3 py-1 font-bold text-white aria-pressed:bg-white aria-pressed:text-black"
+                onClick={() => {
+                  const track = player.current?.textTracks[0];
+                  if (track)
+                    track.mode =
+                      track.mode === "showing" ? "disabled" : "showing";
+                }}
+              >
+                CC
+              </button>
+            )}
             {!video && (
               <button
                 className="cursor-pointer rounded bg-black/75 px-3 py-1"
@@ -181,13 +217,23 @@ export function ProjectMedia({
             </div>
           ) : /\.(mp4|webm|ogv)(?:[?#]|$)/i.test(video) ? (
             <video
+              ref={player}
               src={video}
               aria-label={title}
               controls
               autoPlay
               playsInline
               className="size-full bg-black object-contain"
-            />
+            >
+              {base && (
+                <track
+                  kind="captions"
+                  src={`${base}.vtt`}
+                  srcLang={lang}
+                  label={fr ? "Français" : "English"}
+                />
+              )}
+            </video>
           ) : (
             <iframe
               src={video}

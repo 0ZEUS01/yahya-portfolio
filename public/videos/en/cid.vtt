@@ -1,0 +1,78 @@
+WEBVTT
+
+00:00.000 --> 00:02.135
+Your meeting starts in two minutes.
+
+00:02.160 --> 00:03.825
+You need one report.
+
+00:03.850 --> 00:05.585
+You know the file exists.
+
+00:05.610 --> 00:08.245
+You even remember what the first page
+looks like.
+
+00:08.270 --> 00:11.055
+But... which folder did you put it in?
+
+00:11.080 --> 00:13.995
+When project files are scattered
+across different folders,
+
+00:14.020 --> 00:16.475
+finding the right document takes time.
+
+00:16.500 --> 00:18.965
+And sharing it raises another
+question.
+
+00:18.990 --> 00:20.525
+Who should have access?
+
+00:20.550 --> 00:22.585
+During my internship at CID,
+
+00:22.610 --> 00:24.805
+I built a document management platform
+
+00:24.830 --> 00:26.355
+to solve both problems.
+
+00:26.380 --> 00:27.865
+Let's find that report.
+
+00:27.890 --> 00:29.095
+Open the dashboard.
+
+00:29.120 --> 00:31.575
+There it is, under recent files.
+
+00:31.600 --> 00:33.615
+One click, and you can preview the PDF
+
+00:33.640 --> 00:35.245
+right in your browser.
+
+00:35.270 --> 00:36.735
+You can share it with your team,
+
+00:36.760 --> 00:39.655
+while role-based permissions control
+who can open it.
+
+00:39.680 --> 00:41.475
+I built the interface with Angular,
+
+00:41.500 --> 00:43.285
+used Spring Boot for the back end,
+
+00:43.310 --> 00:46.395
+and optimized database queries in
+PostgreSQL.
+
+00:46.420 --> 00:47.435
+And that meeting?
+
+00:47.460 --> 00:49.585
+You've still got a minute to spare.

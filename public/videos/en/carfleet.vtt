@@ -1,0 +1,96 @@
+WEBVTT
+
+00:00.090 --> 00:03.325
+Imagine being responsible for fifty
+vehicles.
+
+00:03.350 --> 00:04.695
+Where are they right now?
+
+00:04.720 --> 00:06.145
+Which ones need maintenance?
+
+00:06.170 --> 00:09.415
+And what happens if a driver
+encounters a problem on the road?
+
+00:09.440 --> 00:11.915
+Managing an entire fleet with
+spreadsheets,
+
+00:11.940 --> 00:13.415
+phone calls, and manual reports
+
+00:13.440 --> 00:15.805
+can quickly become overwhelming.
+
+00:15.830 --> 00:16.875
+Missed maintenance,
+
+00:16.900 --> 00:17.955
+delayed information,
+
+00:17.980 --> 00:19.615
+and limited visibility.
+
+00:19.640 --> 00:22.775
+That's why, during my internship at
+HB Tech Services,
+
+00:22.800 --> 00:24.645
+I developed a fleet management
+system
+
+00:24.670 --> 00:27.445
+connecting drivers and managers in
+real time.
+
+00:27.470 --> 00:28.545
+Here's how it works.
+
+00:28.570 --> 00:30.805
+Each vehicle is equipped with an
+Android application
+
+00:30.830 --> 00:31.825
+that tracks its location
+
+00:31.850 --> 00:34.335
+and allows drivers to submit
+reports.
+
+00:34.360 --> 00:37.745
+Meanwhile, managers can monitor
+vehicles on an interactive map,
+
+00:37.770 --> 00:39.115
+review their movement history,
+
+00:39.140 --> 00:42.075
+and schedule maintenance through a
+centralized web platform.
+
+00:42.100 --> 00:44.635
+I developed the Android application
+using Java,
+
+00:44.660 --> 00:46.375
+built the web interface with
+Angular,
+
+00:46.400 --> 00:48.525
+and connected both through a Spring
+Boot backend
+
+00:48.550 --> 00:50.545
+and an SQL Server database.
+
+00:50.570 --> 00:51.815
+Fifty vehicles.
+
+00:51.840 --> 00:53.305
+One connected platform.
+
+00:53.330 --> 00:55.655
+And a much clearer view of the road
+ahead.
