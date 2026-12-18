@@ -8,7 +8,6 @@ items:
     demoVideoUrl:
       en: "/videos/en/arkx.mp4"
     repoUrl: ""
-    imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777905386/f95a3086-ac9f-4d3b-800c-817769b5fa7e.png"
     problem: "Agents need to identify the right policy and pass the claim details to a field expert for inspection."
     solution: "Our team linked each claim to its policy and brought inspection notes and attachments together in a single report."
     impact: "Reviewers can open the report and supporting files directly from the claim before approving it."
@@ -26,7 +25,6 @@ items:
     demoVideoUrl:
       en: "/videos/en/cid.mp4"
     repoUrl: ""
-    imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777905677/5f543a04-44fb-429c-8815-faf561b95de3.png"
     problem: "Scattered technical files without granular access control or fast in-browser viewing."
     solution: "Engineered folder hierarchies, role-based permissions, and integrated document previews with Angular, Spring Boot, and PostgreSQL."
     impact: "Deployed on CID's internal server so teams manage and preview files securely."
@@ -49,7 +47,6 @@ items:
     featured: true
     demoVideoUrl:
       en: "/videos/en/carfleet.mp4"
-    imageUrl: "https://res.cloudinary.com/dpwzye1tt/image/upload/v1777910442/41e24ef2-75d7-4535-b538-5d623d035d66.png"
     problem: "Tracking vehicles and scheduling maintenance across field operations."
     solution: "Paired an Android Studio / Java vehicle app with an Angular portal and Spring Boot + SQL Server backend."
     impact: "Centralizes live fleet monitoring, driver reporting, and automated maintenance schedules."

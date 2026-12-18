@@ -1,0 +1,108 @@
+WEBVTT
+
+00:00.000 --> 00:01.615
+Imaginez que vous rentrez chez vous
+
+00:01.640 --> 00:04.475
+et que votre cuisine est inondée.
+
+00:04.500 --> 00:06.275
+Vous appelez votre assureur.
+
+00:06.300 --> 00:09.255
+Mais que se passe-t-il après cet
+appel ?
+
+00:09.280 --> 00:11.525
+Il faut vérifier votre contrat,
+
+00:11.550 --> 00:12.825
+déclarer le sinistre,
+
+00:12.850 --> 00:14.225
+désigner un expert,
+
+00:14.250 --> 00:15.375
+réunir les preuves
+
+00:15.400 --> 00:16.925
+et valider le rapport.
+
+00:16.950 --> 00:19.155
+Quand tout se fait à la main,
+
+00:19.180 --> 00:20.695
+ça se complique…
+
+00:20.720 --> 00:22.155
+très vite.
+
+00:22.180 --> 00:25.405
+C’est pour ça que notre équipe a
+créé ARKx Insurance.
+
+00:25.430 --> 00:27.515
+Cette application Salesforce réunit
+
+00:27.540 --> 00:29.335
+toutes les étapes de gestion d’un
+sinistre
+
+00:29.360 --> 00:31.365
+sur une seule plateforme.
+
+00:31.390 --> 00:32.575
+Comment ça marche ?
+
+00:32.600 --> 00:34.475
+Un agent enregistre le sinistre.
+
+00:34.500 --> 00:36.165
+Le système vérifie le contrat,
+
+00:36.190 --> 00:37.575
+applique les règles métier
+
+00:37.600 --> 00:39.865
+et désigne automatiquement un
+expert.
+
+00:39.890 --> 00:41.655
+L’expert évalue les dégâts,
+
+00:41.680 --> 00:42.795
+joint les preuves
+
+00:42.820 --> 00:44.885
+et soumet son rapport pour
+validation.
+
+00:44.910 --> 00:47.615
+C’est là que j’interviens.
+
+00:47.640 --> 00:49.975
+Avec les Lightning Web Components de
+Salesforce,
+
+00:50.000 --> 00:52.045
+j’ai créé le formulaire d’expertise.
+
+00:52.070 --> 00:54.355
+Les experts y saisissent leurs
+observations,
+
+00:54.380 --> 00:56.105
+joignent photos et documents
+
+00:56.130 --> 00:59.125
+et envoient leur rapport depuis
+Salesforce.
+
+00:59.150 --> 01:00.575
+Du premier appel
+
+01:00.600 --> 01:02.055
+à la validation finale,
+
+01:02.080 --> 01:03.975
+tout se fait au même endroit.

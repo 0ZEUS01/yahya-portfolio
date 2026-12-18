@@ -15,10 +15,11 @@ export function getCategorizedProjects(
 
   const normalized: Project[] = rawItems.map(
     (item: Record<string, unknown>, index: number) => {
-      const videos = item.demoVideoUrl;
+      const videos = item.demoVideoUrl as
+        string | Partial<Record<Locale, string>>;
       const video =
         videos && typeof videos === "object"
-          ? (videos as Partial<Record<Locale, unknown>>)[lang]
+          ? (videos[lang] ?? videos.en)
           : videos;
       const sanitizedImage = item.imageUrl
         ? sanitizeUrl(item.imageUrl, "")

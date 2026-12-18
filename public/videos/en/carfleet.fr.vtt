@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00.090 --> 00:03.325
+Imaginez que vous gérez cinquante
+véhicules.
+
+00:03.350 --> 00:04.695
+Où sont-ils ?
+
+00:04.720 --> 00:06.145
+Lesquels sont à réviser ?
+
+00:06.170 --> 00:09.415
+Et si un conducteur a un problème en
+route ?
+
+00:09.440 --> 00:11.915
+Gérer une flotte avec des tableurs,
+
+00:11.940 --> 00:13.415
+des appels et des rapports manuels,
+
+00:13.440 --> 00:15.805
+ça devient vite compliqué.
+
+00:15.830 --> 00:16.875
+Révisions oubliées,
+
+00:16.900 --> 00:17.955
+infos en retard,
+
+00:17.980 --> 00:19.615
+peu de visibilité.
+
+00:19.640 --> 00:22.775
+Pendant mon stage chez HB Tech
+Services,
+
+00:22.800 --> 00:24.645
+j’ai développé une solution de
+gestion de flotte
+
+00:24.670 --> 00:27.445
+qui relie conducteurs et
+gestionnaires en temps réel.
+
+00:27.470 --> 00:28.545
+Comment ça marche ?
+
+00:28.570 --> 00:30.805
+Chaque véhicule embarque une
+application Android
+
+00:30.830 --> 00:31.825
+qui le localise
+
+00:31.850 --> 00:34.335
+et permet au conducteur de signaler
+un incident.
+
+00:34.360 --> 00:37.745
+Les gestionnaires suivent les
+véhicules sur une carte interactive,
+
+00:37.770 --> 00:39.115
+consultent les trajets passés
+
+00:39.140 --> 00:42.075
+et planifient les révisions sur la
+même plateforme web.
+
+00:42.100 --> 00:44.635
+J’ai développé l’application Android
+en Java,
+
+00:44.660 --> 00:46.375
+créé l’interface web avec Angular
+
+00:46.400 --> 00:48.525
+et relié les deux via un serveur
+Spring Boot
+
+00:48.550 --> 00:50.545
+et une base de données SQL Server.
+
+00:50.570 --> 00:51.815
+Cinquante véhicules.
+
+00:51.840 --> 00:53.305
+Une seule plateforme.
+
+00:53.330 --> 00:55.655
+Et une vision plus claire de la
+route à venir.

@@ -25,7 +25,7 @@ export function ProjectMedia({
   const [captions, setCaptions] = useState(false);
   // Localized portfolio videos have a matching poster and WebVTT file.
   const base =
-    videoUrl?.startsWith(`/videos/${lang}/`) && videoUrl.endsWith(".mp4")
+    videoUrl?.startsWith("/videos/") && videoUrl.endsWith(".mp4")
       ? videoUrl.slice(0, -4)
       : undefined;
   const image = imageUrl || "/images/project-placeholder.svg";
@@ -49,13 +49,16 @@ export function ProjectMedia({
     setIndex((i) => (i + n + slides.length) % slides.length);
   }
   const fr = lang === "fr";
-  const action = videoUrl
-    ? fr
-      ? "Voir la vidéo"
-      : "Watch video"
-    : fr
-      ? "Agrandir l’image"
-      : "Enlarge image";
+  const englishDemo = fr && videoUrl?.startsWith("/videos/en/");
+  const action = englishDemo
+    ? "Vidéo en anglais · ST français"
+    : videoUrl
+      ? fr
+        ? "Voir la vidéo"
+        : "Watch video"
+      : fr
+        ? "Agrandir l’image"
+        : "Enlarge image";
 
   return (
     <>
@@ -228,7 +231,8 @@ export function ProjectMedia({
               {base && (
                 <track
                   kind="captions"
-                  src={`${base}.vtt`}
+                  src={englishDemo ? `${base}.fr.vtt` : `${base}.vtt`}
+                  default={englishDemo}
                   srcLang={lang}
                   label={fr ? "Français" : "English"}
                 />
