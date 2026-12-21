@@ -125,7 +125,12 @@ export default async function CaseStudy({ params }: Props) {
           <p className="mt-2 leading-7">{p.impact}</p>
         </section>
         {p.repoUrl && (
-          <a className="btn mt-5" href={p.repoUrl}>
+          <a
+            className="btn mt-5"
+            href={p.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             GitHub ↗
           </a>
         )}

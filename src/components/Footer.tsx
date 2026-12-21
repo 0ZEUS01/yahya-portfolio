@@ -31,7 +31,11 @@ export function Footer({ profile, fr }: { profile: Profile; fr: boolean }) {
           {phone && (
             <>
               <a href={"tel:" + phone}>{phone}</a>
-              <a href={"https://wa.me/" + phone.replace(/\D/g, "")}>
+              <a
+                href={"https://wa.me/" + phone.replace(/\D/g, "")}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 WhatsApp ↗
               </a>
             </>
@@ -39,7 +43,7 @@ export function Footer({ profile, fr }: { profile: Profile; fr: boolean }) {
           {links
             .filter((l) => l.url.startsWith("https:"))
             .map((l) => (
-              <a key={l.url} href={l.url}>
+              <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer">
                 {l.label} ↗
               </a>
             ))}

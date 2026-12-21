@@ -7,7 +7,7 @@ items:
     period: "June 2026 – Present"
     summary: "Maintain the website, coordinate development tasks and support the CRM."
     achievements:
-      - "Guide new interns and coordinate their development tasks on the association’s website."
+      - "Coordinate an international team of five junior developers, lead team meetings, interview candidates, and mentor new team members."
       - "Maintain and secure the production WordPress site and troubleshoot PHP and MySQL issues."
       - "Administer Salesforce accounts, automate workflows and maintain data quality for an international team."
     stack: ["WordPress", "PHP", "MySQL", "Salesforce", "Flow", "Git"]
